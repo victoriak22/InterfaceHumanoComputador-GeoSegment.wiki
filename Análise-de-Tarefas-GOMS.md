@@ -47,9 +47,6 @@
 
 ## GOAL 3: executar segmentação automática
 
-### METHOD 3.A: executar processamento  
-*(SEL. RULE: imagem carregada e configuração definida)*
-
 - **OP. 3.A.1:** deslocar o cursor até o botão “Executar segmentação”  
 - **OP. 3.A.2:** clicar com o botão esquerdo do mouse  
 - **OP. 3.A.3:** acompanhar barra de progresso  
@@ -59,28 +56,27 @@
 
 ## GOAL 4: visualizar resultados da segmentação
 
-### METHOD 4.A: visualizar mapas lado a lado  
-*(SEL. RULE: foco na interpretação espacial dos resultados)*
-
 - **OP. 4.A.1:** abrir painel de visualização de mapas  
 - **OP. 4.A.2:** ativar visualização lado a lado  
 - **OP. 4.A.3:** aplicar zoom no mapa  
 - **OP. 4.A.4:** alternar camadas de visualização  
 - **OP. 4.A.5:** verificar coerência espacial da segmentação  
 
-### METHOD 4.B: analisar estatísticas por classe  
+## GOAL 4.1: Analisar estatísticas
+
+### METHOD 4.1.A: analisar estatísticas por classe  
 *(SEL. RULE: foco em análise quantitativa do uso do solo)*
 
-- **OP. 4.B.1:** acessar painel de estatísticas  
-- **OP. 4.B.2:** examinar percentuais por classe  
-- **OP. 4.B.3:** comparar distribuição das classes  
-- **OP. 4.B.4:** interpretar resultados numéricos  
+- **OP. 4.1.A.1:** acessar painel de estatísticas  
+- **OP. 4.1.A.2:** examinar percentuais por classe  
+- **OP. 4.1.A.3:** comparar distribuição das classes  
+- **OP. 4.1.A.4:** interpretar resultados numéricos  
 
-### GOAL 4.C: analisar estatísticas por histórico  
+### METHOD 4.1.B: analisar estatísticas por histórico  
 *(SEL. RULE: dados de múltiplas execuções ou períodos disponíveis)*
 
-- **OP. 4.C.1:** selecionar período ou execução anterior  
-- **OP. 4.C.2:** comparar variações nas classes de uso do solo  
-- **OP. 4.C.3:** identificar tendências ou mudanças temporais  
+- **OP. 4.1.B.1:** selecionar período ou execução anterior  
+- **OP. 4.1.B.2:** comparar variações nas classes de uso do solo  
+- **OP. 4.1.B.3:** identificar tendências ou mudanças temporais  
 
 ---

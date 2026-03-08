@@ -1,2 +1,1 @@
-<img width="1359" height="588" alt="image" src="https://github.com/user-attachments/assets/0eab3543-e73b-4945-a28d-c7fa7d119289" />
-Analisar T5.1.1 e T5.1.2 se podem ser feitos ao mesmo tempo. Se sim, editar diagrama.
+<img width="1352" height="592" alt="image" src="https://github.com/user-attachments/assets/e53e7b55-e582-4bc3-bb4e-8f0aab18bcfd" />Analisar T5.1.1 e T5.1.2 se podem ser feitos ao mesmo tempo. Se não, editar diagrama.

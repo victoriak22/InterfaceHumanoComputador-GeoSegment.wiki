@@ -1,6 +1,6 @@
 # HTA – Geração de Insights do Mapa Segmentado
 
-<img width="1291" height="459" alt="image" src="https://github.com/user-attachments/assets/36a1f66f-6f98-40d7-a336-068907d43b3b" />
+<img width="1330" height="414" alt="image" src="https://github.com/user-attachments/assets/db154597-7425-4caa-b5c9-215fbf60efab" />
 
 ## Tabela de Problemas e Recomendações
 
@@ -18,7 +18,7 @@
 | **3.1 Identificar classe dominante** | **Problema:** usuário pode não identificar rapidamente qual classe predomina <br> **Recomendação:** destacar maior valor no gráfico |
 | **3.2 Ver variações entre classes** | **Problema:** diferenças pequenas podem passar despercebidas <br> **Recomendação:** usar cores ou indicadores visuais |
 | **3.3 Ler resumo interpretativo** | **Problema:** texto pode ser técnico demais <br> **Recomendação:** utilizar linguagem simples e direta |
-| **4. Aplicar filtros ou análises adicionais (4.1 / 4.2 / 4.3)** | **Plano:** selecionar período, área de interesse ou atualizar gráficos (em qualquer ordem) <br> **Problema:** muitos filtros podem confundir usuários iniciantes <br> **Recomendação:** fornecer filtros padrão |
+| **4. Aplicar filtros ou análises adicionais (4.1 / 4.2 / 4.3)** | **Plano:** selecionar período, área de interesse ou atualizar gráficos  <br> **Problema:** muitos filtros podem confundir usuários iniciantes <br> **Recomendação:** fornecer filtros padrão |
 | **4.1 Selecionar período** | **Problema:** usuário pode escolher intervalo incorreto <br> **Recomendação:** usar seletor visual de datas |
 | **4.2 Selecionar área de interesse** | **Problema:** dificuldade de navegação no mapa <br> **Recomendação:** permitir zoom e seleção interativa |
 | **4.3 Atualizar gráficos** | **Problema:** usuário pode não perceber atualização dos dados <br> **Recomendação:** usar animações ou mensagens de atualização |

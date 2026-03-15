@@ -1,6 +1,6 @@
 # HTA – Geração de Insights do Mapa Segmentado
 
-<img width="1330" height="414" alt="image" src="https://github.com/user-attachments/assets/db154597-7425-4caa-b5c9-215fbf60efab" />
+<img width="1438" height="449" alt="image" src="https://github.com/user-attachments/assets/9d90940a-c0d9-4524-ab50-ec15dc333812" />
 
 ## Tabela de Problemas e Recomendações
 

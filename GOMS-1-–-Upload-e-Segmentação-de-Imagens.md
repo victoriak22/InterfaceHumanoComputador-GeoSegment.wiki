@@ -4,9 +4,6 @@
 
 # GOAL 1: acessar o sistema GeoSegment
 
-## METHOD 1.A: acessar o sistema via navegador
-*(SEL. RULE: usuário deseja iniciar análise no sistema)*
-
 - OP. 1.A.1: abrir navegador web  
 - OP. 1.A.2: digitar endereço do sistema GeoSegment  
 - OP. 1.A.3: pressionar **Enter** para acessar a página  
@@ -54,9 +51,6 @@
 ---
 
 # GOAL 3: executar segmentação da imagem
-
-## METHOD 3.A: iniciar processamento da imagem
-*(SEL. RULE: usuário deseja gerar mapa segmentado)*
 
 - OP. 3.A.1: deslocar cursor para botão **Executar segmentação**  
 - OP. 3.A.2: clicar no botão **Executar segmentação**  

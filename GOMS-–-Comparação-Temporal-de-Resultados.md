@@ -43,21 +43,8 @@
 
 # GOAL 4: utilizar resultados da comparação
 
-## METHOD 4.A: visualizar indicadores de impacto ambiental
-*(SEL. RULE: usar quando o usuário deseja interpretar impacto das mudanças)*
-
-- OP. 4.A.1: visualizar indicadores de impacto ambiental
-
----
-
-## METHOD 4.B: incluir dados no relatório
-*(SEL. RULE: usar quando o usuário deseja documentar resultados)*
-
-- OP. 4.B.1: selecionar opção **Incluir no relatório**
+- OP. 4.1: visualizar indicadores de impacto ambiental
+- OP. 4.2: selecionar opção **Incluir no relatório**
+- OP. 4.3: clicar em **Compartilhar resultados**
 
 ---
-
-## METHOD 4.C: compartilhar resultados
-*(SEL. RULE: usar quando o usuário deseja enviar resultados para outros usuários)*
-
-- OP. 4.C.1: clicar em **Compartilhar resultados**

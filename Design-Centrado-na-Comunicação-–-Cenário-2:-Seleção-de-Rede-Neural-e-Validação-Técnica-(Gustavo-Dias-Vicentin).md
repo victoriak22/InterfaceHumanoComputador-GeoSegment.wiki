@@ -1,4 +1,4 @@
-## 🟦 Design Centrado na Comunicação – Cenário 2: Seleção de Rede Neural e Validação Técnica (Gustavo Dias Vicentin)
+## Design Centrado na Comunicação – Cenário 2: Seleção de Rede Neural e Validação Técnica (Gustavo Dias Vicentin)
 
 | tópico > subtópico (diálogo) | falas e signos |
 |-----------------------------|----------------|

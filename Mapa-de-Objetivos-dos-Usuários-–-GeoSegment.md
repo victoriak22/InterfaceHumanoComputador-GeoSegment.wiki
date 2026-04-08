@@ -11,7 +11,7 @@
 
 --- 
 
-<img width="873" height="584" alt="image" src="https://github.com/user-attachments/assets/8b703c7f-fdb5-45b3-a9a0-097e633ee5cb" />
+<img width="820" height="533" alt="image" src="https://github.com/user-attachments/assets/7b564a54-b110-4911-97ea-dd0b4379d6bb" />
 
 ## **Verificar qual está melhor**
 

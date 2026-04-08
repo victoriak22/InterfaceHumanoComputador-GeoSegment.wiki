@@ -1,4 +1,4 @@
-## 🟦 Design Centrado na Comunicação – Cenário 4: Comparação Temporal de Resultados (Lucas Rebouças Silva)
+## Design Centrado na Comunicação – Cenário 4: Comparação Temporal de Resultados (Lucas Rebouças Silva)
 
 | tópico > subtópico (diálogo) | falas e signos |
 |-----------------------------|----------------|

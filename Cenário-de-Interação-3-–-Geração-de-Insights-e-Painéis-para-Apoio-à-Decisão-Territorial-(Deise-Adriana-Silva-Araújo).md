@@ -1,11 +1,11 @@
-## 🟦 Cenário de Interação 3 – Geração de Insights e Painéis para Apoio à Decisão Territorial  (Deise Adriana Silva Araújo)
+## Cenário de Interação 3 – Geração de Insights e Painéis para Apoio à Decisão Territorial  (Deise Adriana Silva Araújo)
 
 **Funcionalidade (Tópico 01):** Geração de insights e painéis (dashboards)  
 **Atores:** Ricardo Mendes (analista ambiental do ICMBio), Cláudia Torres (gestora de políticas públicas), Sistema GeoSegment  
 
 ---
 
-### 📖 Cenário de Interação
+### Cenário de Interação
 
 Ricardo Mendes acessa o sistema GeoSegment após realizar a segmentação de uma imagem, com o objetivo de obter estatísticas e insights que apoiem a elaboração de um relatório sobre mudanças territoriais.
 
@@ -21,6 +21,6 @@ Ao mesmo tempo, Cláudia Torres utiliza essas informações para apoiar decisõe
 
 ---
 
-### ✅ Avaliação
+### Avaliação
 
 O objetivo é alcançado quando Ricardo consegue interpretar os resultados da segmentação por meio de informações claras e organizadas, gerar um relatório de forma eficiente e quando Cláudia consegue compreender os dados apresentados e utilizá-los para apoiar a tomada de decisão.

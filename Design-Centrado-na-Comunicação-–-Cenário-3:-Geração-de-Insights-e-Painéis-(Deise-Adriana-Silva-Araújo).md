@@ -8,7 +8,7 @@
 |  | D: O sistema apresenta informações organizadas sobre as **classes** identificadas. |
 | > analisar dados visuais | U: Quero visualizar os **dados** de forma clara. |
 |  | D: O sistema fornece **representações visuais** para facilitar a interpretação. |
-| > comparar períodos | U: Quero **verificar** mudanças ao longo do tempo. |
+| > comparar períodos | U: Quero verificar **mudanças** ao longo do **tempo**. |
 |  | D: O sistema apresenta comparações entre diferentes **períodos**. |
 | > identificar mudanças | U: Quero identificar **áreas** com alterações. |
 |  | D: O sistema destaca variações relevantes nos **dados** analisados. |

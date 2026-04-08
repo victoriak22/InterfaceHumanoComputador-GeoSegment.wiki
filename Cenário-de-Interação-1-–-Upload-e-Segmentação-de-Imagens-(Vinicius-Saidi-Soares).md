@@ -1,11 +1,11 @@
-## 🟦 Cenário de Interação 1 – Upload e Segmentação de Imagens (Vinicius Saidi Soares)
+## Cenário de Interação 1 – Upload e Segmentação de Imagens (Vinicius Saidi Soares)
 
 **Funcionalidade (Tópico 01):** Segmentação de imagens – upload e processamento  
 **Atores:** Ricardo Mendes (analista ambiental do ICMBio), Sistema GeoSegment  
 
 ---
 
-### 📖 Cenário de Interação
+### Cenário de Interação
 
 Ricardo Mendes acessa o sistema GeoSegment com o objetivo de realizar a segmentação de uma imagem aérea da APA de Petrópolis. Ele deseja enviar a imagem de forma rápida e confiável, sem depender de ferramentas locais.
 
@@ -19,6 +19,6 @@ O sistema então inicia o processamento da imagem e informa que a segmentação 
 
 ---
 
-### ✅ Avaliação
+### Avaliação
 
 O objetivo é alcançado quando Ricardo consegue enviar a imagem sem erros, acompanhar o progresso do envio e visualizar o resultado da segmentação de forma clara e integrada, em tempo adequado.

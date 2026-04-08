@@ -1,4 +1,4 @@
-## 🟦 Design Centrado na Comunicação – Cenário 3: Geração de Insights e Painéis (Deise Adriana Silva Araújo)
+## Design Centrado na Comunicação – Cenário 3: Geração de Insights e Painéis (Deise Adriana Silva Araújo)
 
 | tópico > subtópico (diálogo) | falas e signos |
 |-----------------------------|----------------|

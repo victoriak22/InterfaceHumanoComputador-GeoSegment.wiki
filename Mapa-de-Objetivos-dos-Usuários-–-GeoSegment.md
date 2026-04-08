@@ -1,4 +1,4 @@
-## 🟦Mapa de Objetivos dos Usuários – GeoSegment
+## Mapa de Objetivos dos Usuários – GeoSegment
 
 | Objetivos | Tipo de objetivo | Descrição dos objetivos |
 |----------|------------------|------------------------|

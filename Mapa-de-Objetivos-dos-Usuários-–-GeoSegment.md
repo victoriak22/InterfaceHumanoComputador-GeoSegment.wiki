@@ -10,6 +10,9 @@
 | Gerenciar histórico e relatórios | Instrumental indireto | Armazenar resultados <br> Retomar análises <br> Gerar relatórios |
 
 --- 
+
+<img width="873" height="584" alt="image" src="https://github.com/user-attachments/assets/8b703c7f-fdb5-45b3-a9a0-097e633ee5cb" />
+
 ## **Verificar qual está melhor**
 
 

@@ -1,11 +1,11 @@
-## 🟦 Cenário de Interação 4 – Comparação Temporal de Resultados  (Lucas Rebouças Silva)
+## Cenário de Interação 4 – Comparação Temporal de Resultados  (Lucas Rebouças Silva)
 
 **Funcionalidade (Tópico 01):** Comparação temporal de resultados  
 **Atores:** Ricardo Mendes (analista ambiental), Felipe Antunes (consultor ambiental), Sistema GeoSegment  
 
 ---
 
-### 📖 Cenário de Interação
+### Cenário de Interação
 
 Ricardo Mendes e Felipe Antunes acessam o sistema GeoSegment com o objetivo de comparar resultados de segmentação referentes a diferentes períodos, buscando identificar mudanças na cobertura do território.
 
@@ -21,6 +21,6 @@ Após a análise, Ricardo e Felipe utilizam os resultados obtidos para complemen
 
 ---
 
-### ✅ Avaliação
+### Avaliação
 
 O objetivo é alcançado quando Ricardo e Felipe conseguem comparar diferentes períodos de forma rápida e integrada, compreender claramente as mudanças ocorridas e utilizar essas informações para apoiar análises e tomadas de decisão, sem a necessidade de recorrer a ferramentas externas.

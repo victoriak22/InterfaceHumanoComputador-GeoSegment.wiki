@@ -1,4 +1,4 @@
-## 🟦 Design Centrado na Comunicação – Cenário 5: Dashboard Inicial, Histórico e Timeline (Victor Caldeira Iak)
+## Design Centrado na Comunicação – Cenário 5: Dashboard Inicial, Histórico e Timeline (Victor Caldeira Iak)
 
 | tópico > subtópico (diálogo) | falas e signos |
 |-----------------------------|----------------|

@@ -1,4 +1,4 @@
-## 🟦 Cenário de Interação 1 – Upload e Segmentação de Imagens
+## 🟦 Cenário de Interação 1 – Upload e Segmentação de Imagens (Vinicius Saidi Soares)
 
 **Funcionalidade (Tópico 01):** Segmentação de imagens – upload e processamento  
 **Atores:** Ricardo Mendes (analista ambiental do ICMBio), Sistema GeoSegment  

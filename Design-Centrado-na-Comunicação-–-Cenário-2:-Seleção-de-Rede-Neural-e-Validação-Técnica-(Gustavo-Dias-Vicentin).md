@@ -5,7 +5,7 @@
 | seleção de rede neural | U: Preciso escolher um modelo de **rede neural** para realizar a segmentação. |
 | > acessar modelos disponíveis | D: O sistema apresenta as **arquiteturas** disponíveis para seleção. |
 | > visualizar informações técnicas | U: Quero ver os detalhes técnicos dos **modelos**. |
-|  | D: O sistema exibe **métricas** de desempenho e **parâmetros** dos modelos. |
+|  | D: O sistema exibe **métricas de desempenho** e **parâmetros dos modelos**. |
 | > comparar modelos | U: Quero comparar as **opções** para decidir qual usar. |
 |  | D: O sistema organiza as informações permitindo a comparação entre **modelos**. |
 | > compreender critérios | U: Preciso justificar minha escolha com base em **dados**. |

@@ -1,11 +1,11 @@
-## 🟦 Cenário de Interação 5 – Dashboard Inicial, Histórico e Timeline (Victor Caldeira Iak)
+## Cenário de Interação 5 – Dashboard Inicial, Histórico e Timeline (Victor Caldeira Iak)
 
 **Funcionalidade (Tópico 01):** Dashboard inicial (Histórico de uso e timeline)  
 **Atores:** Ricardo Mendes (analista ambiental), Felipe Antunes (consultor ambiental), Sistema GeoSegment  
 
 ---
 
-### 📖 Cenário de Interação
+### Cenário de Interação
 
 Ricardo Mendes e Felipe Antunes acessam o sistema GeoSegment com o objetivo de visualizar o histórico de processamentos e obter uma visão geral das atividades realizadas.
 
@@ -21,6 +21,6 @@ O sistema mantém o histórico atualizado e garante que os usuários possam alte
 
 ---
 
-### ✅ Avaliação
+### Avaliação
 
 O objetivo é alcançado quando Ricardo e Felipe conseguem acessar rapidamente o histórico de processamentos, identificar e retomar trabalhos anteriores com facilidade e navegar entre diferentes atividades de forma clara e organizada.

@@ -1,4 +1,4 @@
-## 🟦 Cenário de Interação 2 – Seleção de Rede Neural e Validação Técnica
+## 🟦 Cenário de Interação 2 – Seleção de Rede Neural e Validação Técnica  (Gustavo Dias Vicentin)
 
 **Funcionalidade (Tópico 01):** Seleção de redes neurais e informações técnicas  
 **Atores:** Dra. Helena Silveira (pesquisadora), Sistema GeoSegment  

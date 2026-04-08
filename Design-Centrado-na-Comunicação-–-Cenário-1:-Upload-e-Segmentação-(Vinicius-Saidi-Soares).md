@@ -1,4 +1,4 @@
-## 🟦 Design Centrado na Comunicação – Cenário 1: Upload e Segmentação (Vinicius Saidi Soares)
+## Design Centrado na Comunicação – Cenário 1: Upload e Segmentação (Vinicius Saidi Soares)
 
 | tópico > subtópico (diálogo) | falas e signos |
 |-----------------------------|----------------|

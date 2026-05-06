@@ -109,6 +109,24 @@ As imagens, datas e modelos utilizados permanecem visíveis, permitindo reconhec
 
 ---
 
+# Tela 5 — Gráficos e Relatório de Uso do Solo
+
+<img width="1006" height="475" alt="image" src="https://github.com/user-attachments/assets/7cfb0334-0ce5-4504-a0c9-8d9353e0b5bb" />
+
+## Princípios Aplicados
+- Conteúdo relevante e expressão adequada
+- Promovendo a eficiência do usuário
+- Visibilidade e reconhecimento
+- Correspondência com expectativas do usuário
+
+## Análise
+
+A tela de relatório apresenta informações analíticas de forma organizada e visualmente compreensível, utilizando gráficos, indicadores percentuais e comparação temporal para facilitar interpretação dos dados ambientais.
+Os gráficos permitem reconhecimento rápido das mudanças no uso do solo, reduzindo esforço cognitivo durante a análise. A funcionalidade de exportação em PDF melhora eficiência do usuário ao permitir geração de relatórios para documentação e tomada de decisão.
+Além disso, os termos utilizados, como “Floresta”, “Agricultura”, “Urbano” e “Corpos d’água”, mantêm correspondência com o domínio ambiental e com as expectativas dos usuários do sistema. 
+
+--- 
+
 # Tela 6 — Sobre o Sistema
 
 <img width="1575" height="820" alt="image" src="https://github.com/user-attachments/assets/401af285-3f6b-4c16-b014-c68aa24766c6" />

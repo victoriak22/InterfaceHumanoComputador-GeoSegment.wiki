@@ -31,7 +31,7 @@ O sistema também utiliza linguagem objetiva e organização minimalista, facili
 
 ---
 
-# Tela 3 — Mensagem de Erro de Upload
+# Tela 2 — Mensagem de Erro de Upload
 
 <img width="1539" height="813" alt="image" src="https://github.com/user-attachments/assets/794763cf-8afb-4ed8-ab7e-8a77829fb0ec" />
 
@@ -45,7 +45,7 @@ O sistema apresenta mensagens de erro claras quando o usuário tenta enviar form
 
 ---
 
-# Tela 4 — Seleção de Modelo
+# Tela 3 — Seleção de Modelo
 
 <img width="1539" height="813" alt="image" src="https://github.com/user-attachments/assets/e1529de0-2297-4a24-bcc1-5a821a46b8e6" />
 
@@ -61,7 +61,7 @@ A interface utiliza destaque visual para indicar claramente o modelo selecionado
 
 ---
 
-# Tela 5 — Comparação Temporal
+# Tela 4 — Comparação Temporal
 
 <img width="1574" height="748" alt="image" src="https://github.com/user-attachments/assets/62f1f9b3-19e8-4ba6-a083-f148f53d50f9" />
 
@@ -77,7 +77,7 @@ As informações relevantes permanecem visíveis durante toda a interação, pro
 
 ---
 
-# Tela 5 — Mapa de Mudanças Detectadas
+# Tela 4 — Mapa de Mudanças Detectadas
 
 <img width="1660" height="839" alt="image" src="https://github.com/user-attachments/assets/0dbc7314-38a0-43fd-9bbd-be710b1df262" />
 
@@ -93,7 +93,7 @@ A organização das informações reduz esforço cognitivo e melhora eficiência
 
 ---
 
-# Tela 6 — Histórico
+# Tela 5 — Histórico
 
 <img width="1535" height="817" alt="image" src="https://github.com/user-attachments/assets/7470afee-2650-48ea-9119-8bc17eacdb6d" />
 
@@ -109,7 +109,7 @@ As imagens, datas e modelos utilizados permanecem visíveis, permitindo reconhec
 
 ---
 
-# Tela 7 — Sobre o Sistema
+# Tela 6 — Sobre o Sistema
 
 <img width="1575" height="820" alt="image" src="https://github.com/user-attachments/assets/401af285-3f6b-4c16-b014-c68aa24766c6" />
 

@@ -88,10 +88,31 @@ As informações relevantes permanecem visíveis durante toda a interação, pro
 
 ## Análise
 
-O sistema apresenta os resultados da análise de forma visual e organizada, utilizando legendas, indicadores percentuais e métricas resumidas para facilitar interpretação rápida dos dados. As categorias de mudança são destacadas visualmente, permitindo identificação eficiente das alterações ambientais detectadas.
+O sistema apresenta os resultados da análise de forma visual e organizada, utilizando legendas, indicadores percentuais e métricas resumidas para facilitar interpretação rápida dos dados.<br>
+As categorias de mudança são destacadas visualmente, permitindo identificação eficiente das alterações ambientais detectadas.<br>
 A organização das informações reduz esforço cognitivo e melhora eficiência na análise dos resultados. 
 
 ---
+
+# Tela 4 — Gráficos da Comparação Temporal
+
+# **Gerar essa tela**
+
+## Princípios Aplicados
+- Conteúdo relevante e expressão adequada
+- Visibilidade e reconhecimento
+- Promovendo a eficiência do usuário
+- Correspondência com expectativas do usuário
+
+## Análise
+
+A tela de gráficos apresenta os resultados da comparação temporal de forma visual e organizada, utilizando gráficos estatísticos, indicadores percentuais e distribuição de categorias ambientais para facilitar interpretação das mudanças detectadas no uso do solo.<br>
+Os gráficos permitem reconhecimento rápido das alterações entre diferentes períodos analisados, reduzindo esforço cognitivo durante a interpretação dos dados.<br>
+As informações ficam organizadas em painéis visuais claros, permitindo comparação eficiente entre áreas urbanas, vegetação, agricultura e corpos d’água.<br>
+A funcionalidade de exportação de relatório em PDF melhora eficiência do usuário ao possibilitar armazenamento, documentação e compartilhamento das análises realizadas.<br>
+Além disso, os termos e categorias apresentados mantêm correspondência com o domínio ambiental e com as expectativas dos usuários especialistas em análise territorial e monitoramento ambiental.
+
+--- 
 
 # Tela 5 — Histórico
 
@@ -104,26 +125,30 @@ A organização das informações reduz esforço cognitivo e melhora eficiência
 
 ## Análise
 
-A funcionalidade de histórico permite acesso rápido às segmentações anteriores realizadas pelo usuário. Os registros são exibidos em formato padronizado, mantendo consistência visual com o restante da interface.
+A funcionalidade de histórico permite acesso rápido às segmentações anteriores realizadas pelo usuário.<br>
+Os registros são exibidos em formato padronizado, mantendo consistência visual com o restante da interface.<br>
 As imagens, datas e modelos utilizados permanecem visíveis, permitindo reconhecimento imediato das análises previamente executadas. 
 
 ---
 
-# Tela 5 — Gráficos e Relatório de Uso do Solo
+# Tela 5 — Histórico e Relatórios
 
-<img width="1006" height="475" alt="image" src="https://github.com/user-attachments/assets/7cfb0334-0ce5-4504-a0c9-8d9353e0b5bb" />
+# **Gerar essa tela**
 
 ## Princípios Aplicados
-- Conteúdo relevante e expressão adequada
-- Promovendo a eficiência do usuário
+- Eficiência do usuário
 - Visibilidade e reconhecimento
-- Correspondência com expectativas do usuário
+- Controle e liberdade do usuário
+- Conteúdo relevante e expressão adequada
+- Projeto para erros
 
 ## Análise
 
-A tela de relatório apresenta informações analíticas de forma organizada e visualmente compreensível, utilizando gráficos, indicadores percentuais e comparação temporal para facilitar interpretação dos dados ambientais.<br>
-Os gráficos permitem reconhecimento rápido das mudanças no uso do solo, reduzindo esforço cognitivo durante a análise. A funcionalidade de exportação em PDF melhora eficiência do usuário ao permitir geração de relatórios para documentação e tomada de decisão.<br>
-Além disso, os termos utilizados, como “Floresta”, “Agricultura”, “Urbano” e “Corpos d’água”, mantêm correspondência com o domínio ambiental e com as expectativas dos usuários do sistema. 
+A tela de histórico apresenta ao usuário uma lista organizada das análises realizadas anteriormente, exibindo informações como data, tipo de segmentação, status do processamento e miniaturas dos resultados obtidos. Essa organização facilita reconhecimento rápido das operações já executadas e melhora eficiência durante a navegação.<br>
+O sistema permite que o usuário selecione registros específicos para visualizar detalhes completos da análise, incluindo mapas segmentados, métricas ambientais e relatórios associados.<br> 
+Também é possível exportar relatórios em PDF para documentação e compartilhamento dos resultados.<br>
+A interface utiliza linguagem objetiva e disposição visual padronizada, mantendo consistência com as demais telas do sistema e reduzindo esforço cognitivo durante o uso.<br>
+Além disso, o sistema apresenta mensagens claras em situações como ausência de registros ou falha na geração de relatórios, auxiliando recuperação de erros e continuidade da interação do usuário.
 
 --- 
 

@@ -121,8 +121,8 @@ As imagens, datas e modelos utilizados permanecem visíveis, permitindo reconhec
 
 ## Análise
 
-A tela de relatório apresenta informações analíticas de forma organizada e visualmente compreensível, utilizando gráficos, indicadores percentuais e comparação temporal para facilitar interpretação dos dados ambientais.
-Os gráficos permitem reconhecimento rápido das mudanças no uso do solo, reduzindo esforço cognitivo durante a análise. A funcionalidade de exportação em PDF melhora eficiência do usuário ao permitir geração de relatórios para documentação e tomada de decisão.
+A tela de relatório apresenta informações analíticas de forma organizada e visualmente compreensível, utilizando gráficos, indicadores percentuais e comparação temporal para facilitar interpretação dos dados ambientais.<br>
+Os gráficos permitem reconhecimento rápido das mudanças no uso do solo, reduzindo esforço cognitivo durante a análise. A funcionalidade de exportação em PDF melhora eficiência do usuário ao permitir geração de relatórios para documentação e tomada de decisão.<br>
 Além disso, os termos utilizados, como “Floresta”, “Agricultura”, “Urbano” e “Corpos d’água”, mantêm correspondência com o domínio ambiental e com as expectativas dos usuários do sistema. 
 
 --- 

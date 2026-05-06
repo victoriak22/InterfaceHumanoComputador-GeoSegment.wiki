@@ -1,5 +1,7 @@
 # Tela 1 — Home / Segmentações Recentes
 
+<img width="1540" height="817" alt="image" src="https://github.com/user-attachments/assets/9321d8cb-b795-4a9a-8bbd-eef038f1e5df" />
+
 ## Princípios Aplicados
 - Simplicidade nas estruturas das tarefas
 - Consistência e padronização
@@ -7,13 +9,14 @@
 
 ## Análise
 
-A tela inicial do GeoSegment AI apresenta organização simples e intuitiva das funcionalidades principais, reduzindo a complexidade de navegação do usuário. O menu lateral mantém consistência visual entre todas as telas do sistema, utilizando mesma paleta de cores, tipografia e posicionamento dos componentes.
-
-Além disso, as segmentações recentes ficam visíveis ao usuário, permitindo reconhecimento rápido de análises anteriores e facilitando o acesso às informações principais do sistema. :contentReference[oaicite:0]{index=0}
+A tela inicial do GeoSegment AI apresenta organização simples e intuitiva das funcionalidades principais, reduzindo a complexidade de navegação do usuário.<br> O menu lateral mantém consistência visual entre todas as telas do sistema, utilizando mesma paleta de cores, tipografia e posicionamento dos componentes.<br>
+Além disso, as segmentações recentes ficam visíveis ao usuário, permitindo reconhecimento rápido de análises anteriores e facilitando o acesso às informações principais do sistema. 
 
 ---
 
 # Tela 2 — Upload de Imagem
+
+<img width="1541" height="749" alt="image" src="https://github.com/user-attachments/assets/96582647-92d5-4b62-be5d-2e08dc91ccde" />
 
 ## Princípios Aplicados
 - Projeto para erros
@@ -30,6 +33,8 @@ O sistema também utiliza linguagem objetiva e organização minimalista, facili
 
 # Tela 3 — Mensagem de Erro de Upload
 
+<img width="1539" height="813" alt="image" src="https://github.com/user-attachments/assets/794763cf-8afb-4ed8-ab7e-8a77829fb0ec" />
+
 ## Princípios Aplicados
 - Projeto para erros
 - Visibilidade e reconhecimento
@@ -41,6 +46,8 @@ O sistema apresenta mensagens de erro claras quando o usuário tenta enviar form
 ---
 
 # Tela 4 — Seleção de Modelo
+
+<img width="1539" height="813" alt="image" src="https://github.com/user-attachments/assets/e1529de0-2297-4a24-bcc1-5a821a46b8e6" />
 
 ## Princípios Aplicados
 - Controle e liberdade do usuário
@@ -56,6 +63,8 @@ A interface utiliza destaque visual para indicar claramente o modelo selecionado
 
 # Tela 5 — Comparação Temporal
 
+<img width="1574" height="748" alt="image" src="https://github.com/user-attachments/assets/62f1f9b3-19e8-4ba6-a083-f148f53d50f9" />
+
 ## Princípios Aplicados
 - Correspondência com expectativas do usuário
 - Conteúdo relevante e expressão adequada
@@ -68,7 +77,9 @@ As informações relevantes permanecem visíveis durante toda a interação, pro
 
 ---
 
-# Tela 6 — Mapa de Mudanças Detectadas
+# Tela 5 — Mapa de Mudanças Detectadas
+
+<img width="1660" height="839" alt="image" src="https://github.com/user-attachments/assets/0dbc7314-38a0-43fd-9bbd-be710b1df262" />
 
 ## Princípios Aplicados
 - Conteúdo relevante e expressão adequada
@@ -78,12 +89,13 @@ As informações relevantes permanecem visíveis durante toda a interação, pro
 ## Análise
 
 O sistema apresenta os resultados da análise de forma visual e organizada, utilizando legendas, indicadores percentuais e métricas resumidas para facilitar interpretação rápida dos dados. As categorias de mudança são destacadas visualmente, permitindo identificação eficiente das alterações ambientais detectadas.
-
 A organização das informações reduz esforço cognitivo e melhora eficiência na análise dos resultados. 
 
 ---
 
-# Tela 7 — Histórico
+# Tela 6 — Histórico
+
+<img width="1535" height="817" alt="image" src="https://github.com/user-attachments/assets/7470afee-2650-48ea-9119-8bc17eacdb6d" />
 
 ## Princípios Aplicados
 - Eficiência do usuário
@@ -97,7 +109,9 @@ As imagens, datas e modelos utilizados permanecem visíveis, permitindo reconhec
 
 ---
 
-# Tela 8 — Sobre o Sistema
+# Tela 7 — Sobre o Sistema
+
+<img width="1575" height="820" alt="image" src="https://github.com/user-attachments/assets/401af285-3f6b-4c16-b014-c68aa24766c6" />
 
 ## Princípios Aplicados
 - Conteúdo relevante e expressão adequada

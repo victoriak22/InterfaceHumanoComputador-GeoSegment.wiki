@@ -33,7 +33,7 @@ O sistema também utiliza linguagem objetiva e organização minimalista, facili
 
 # Tela 2 — Mensagem de Erro de Upload
 
-<img width="1539" height="813" alt="image" src="https://github.com/user-attachments/assets/794763cf-8afb-4ed8-ab7e-8a77829fb0ec" />
+<img width="1688" height="767" alt="image" src="https://github.com/user-attachments/assets/14f6c1a5-d275-49ff-b10f-dc89f34b309f" />
 
 ## Princípios Aplicados
 - Projeto para erros

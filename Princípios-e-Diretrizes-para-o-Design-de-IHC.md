@@ -164,3 +164,30 @@ Além disso, o sistema apresenta mensagens claras em situações como ausência 
 
 A tela “Sobre” apresenta informações institucionais e funcionais do GeoSegment AI utilizando linguagem clara, objetiva e alinhada ao domínio ambiental. O conteúdo foi organizado em blocos temáticos, facilitando leitura e compreensão das funcionalidades do sistema.
 Essa abordagem reduz ambiguidades e melhora comunicação entre sistema e usuário. 
+
+--- 
+
+# Síntese de Conformidade
+
+| Decisão de Design Implementada | Origem |
+|---|---|
+| Menu lateral fixo para navegação entre funcionalidades | Princípio de simplicidade nas estruturas das tarefas — Barbosa e Silva |
+| Uso de termos ambientais como “Floresta”, “Área Urbana” e “Vegetação” | Correspondência com expectativas do usuário — Barbosa e Silva |
+| Feedback visual durante upload e processamento | Visibilidade do estado do sistema — Nielsen |
+| Destaque visual do modelo selecionado | Visibilidade e reconhecimento — Barbosa e Silva |
+| Botão de processamento desabilitado sem imagem válida | Projeto para erros — Barbosa e Silva / Prevenção de erros — Shneiderman |
+| Mensagem de erro para formatos inválidos | Projeto para erros — Barbosa e Silva |
+| Paleta de cores consistente em todas as telas | Consistência e padronização — Barbosa e Silva / Shneiderman |
+| Uso de gráficos para interpretação dos resultados | Conteúdo relevante e expressão adequada — Barbosa e Silva |
+| Exportação de relatórios em PDF | Promovendo a eficiência do usuário — Barbosa e Silva |
+| Comparação temporal entre períodos | Correspondência com o domínio ambiental e análise contextual |
+| Organização das informações em cards e painéis | Boas práticas de componentização — React |
+| Estrutura baseada em interface web responsiva | WCAG 2.1 — W3C |
+| Navegação simples com poucas etapas | Learnability — Nielsen / Mayhew |
+| Indicadores percentuais e legendas visuais | Visibilidade e reconhecimento — Barbosa e Silva |
+| Possibilidade de reenviar imagens e trocar modelos | Controle e liberdade do usuário — Barbosa e Silva / Nielsen |
+| Exibição de status do processamento | Feedback imediato — Shneiderman |
+| Interface em tela única para tarefas principais | Eficiência de uso — Nielsen |
+| Organização modular da interface | Boas práticas de desenvolvimento — React |
+| API RESTful documentada automaticamente | Boas práticas REST — FastAPI |
+| Uso de cores distintas para categorias ambientais | WCAG 2.1 — acessibilidade visual |

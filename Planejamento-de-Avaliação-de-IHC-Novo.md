@@ -47,165 +47,168 @@ Para cada objetivo estabelecido, são definidas perguntas específicas que auxil
 
 ## Perguntas sobre Problemas na Interação e Interface
 
-- O usuário consegue realizar o envio de imagens nos formatos (.tif, .png e .jpg) sem necessidade de orientação prévia? Quantos erros ou tentativas incorretas ocorrem durante essa tarefa?
-- O feedback apresentado pelo sistema durante o processo de upload, como “aguardando”, “processando” e “concluído”, é suficientemente visível e compreensível para o analista ambiental?
-- O usuário consegue identificar e selecionar o modelo de IA mais adequado (DeepLabV3+ ou V2) a partir das informações exibidas na tela de Seleção de Modelo?
-- As métricas apresentadas pelo sistema, como precisão e velocidade de processamento, são compreendidas por usuários com menor conhecimento técnico, como o consultor ambiental privado e a gestora de políticas públicas?
-- O recurso de Comparação Temporal pode ser ativado corretamente sem gerar ambiguidades? O usuário compreende quais informações ou imagens estão sendo comparadas?
-- O histórico de processamentos disponível na tela Home permite que o usuário localize e retome atividades anteriores de maneira simples e eficiente?
-- Quais elementos da interface provocam dúvidas, hesitação ou induzem o usuário a cometer erros durante a navegação e execução das tarefas?- 
-- O usuário consegue compreender claramente qual deve ser a próxima ação a ser realizada em cada etapa do sistema?
+1 - O usuário consegue realizar o envio de imagens nos formatos (.tif, .png e .jpg) sem necessidade de orientação prévia? Quantos erros ou tentativas incorretas ocorrem durante essa tarefa?<br>
+2 - O feedback apresentado pelo sistema durante o processo de upload, como “aguardando”, “processando” e “concluído”, é suficientemente visível e compreensível para o analista ambiental?<br>
+3 - O usuário consegue identificar e selecionar o modelo de IA mais adequado (DeepLabV3+ ou V2) a partir das informações exibidas na tela de Seleção de Modelo?<br>
+4 - As métricas apresentadas pelo sistema, como precisão e velocidade de processamento, são compreendidas por usuários com menor conhecimento técnico, como o consultor ambiental privado e a gestora de políticas públicas?<br>
+5 - O recurso de Comparação Temporal pode ser ativado corretamente sem gerar ambiguidades? O usuário compreende quais informações ou imagens estão sendo comparadas?<br>
+6 - O histórico de processamentos disponível na tela Home permite que o usuário localize e retome atividades anteriores de maneira simples e eficiente?<br>
+7 - Quais elementos da interface provocam dúvidas, hesitação ou induzem o usuário a cometer erros durante a navegação e execução das tarefas? <br>
+8 - O usuário consegue compreender claramente qual deve ser a próxima ação a ser realizada em cada etapa do sistema?<br>
 
 ## Perguntas sobre Apropriação de Tecnologia
 
-- O consultor ambiental privado consegue realizar a exportação dos dados de cobertura vegetal de forma autônoma para utilização em laudos técnicos?
-- A gestora de políticas públicas consegue compreender os gráficos e o resumo textual gerados pelo sistema para apoiar apresentações e discussões em reuniões?
-- O sistema é percebido pelos usuários como uma solução mais eficiente ou vantajosa em relação às ferramentas utilizadas atualmente, como QGIS, ArcGIS e planilhas?
-- O uso do sistema contribui para tornar as atividades dos usuários mais simples e menos cansativas mentalmente quando comparado ao fluxo de trabalho atual?
+9 - O consultor ambiental privado consegue realizar a exportação dos dados de cobertura vegetal de forma autônoma para utilização em laudos técnicos?<br>
+10 - A gestora de políticas públicas consegue compreender os gráficos e o resumo textual gerados pelo sistema para apoiar apresentações e discussões em reuniões?<br>
+11 - O sistema é percebido pelos usuários como uma solução mais eficiente ou vantajosa em relação às ferramentas utilizadas atualmente, como QGIS, ArcGIS e planilhas?<br>
+12 - O uso do sistema contribui para tornar as atividades dos usuários mais simples e menos cansativas mentalmente quando comparado ao fluxo de trabalho atual?<br>
 
 ## Perguntas sobre Conformidade com Heurísticas
 
-- O sistema fornece informações claras e contínuas sobre o andamento do processamento, permitindo que o usuário acompanhe o estado atual das operações realizadas?
-- Os termos, mensagens e nomenclaturas utilizados na interface são compatíveis com o vocabulário e o contexto dos usuários da área ambiental?
-- O usuário possui liberdade para cancelar, corrigir ou desfazer ações realizadas incorretamente, como alterar o modelo selecionado antes da conclusão do processamento?
-- A interface mantém padronização visual e terminológica entre as diferentes telas e funcionalidades do sistema?
-- O sistema adota mecanismos de prevenção de erros, como validação do formato de arquivos antes do envio das imagens?
+13 - O sistema fornece informações claras e contínuas sobre o andamento do processamento, permitindo que o usuário acompanhe o estado atual das operações realizadas?<br>
+14 - Os termos, mensagens e nomenclaturas utilizados na interface são compatíveis com o vocabulário e o contexto dos usuários da área ambiental?<br>
+15 - O usuário possui liberdade para cancelar, corrigir ou desfazer ações realizadas incorretamente, como alterar o modelo selecionado antes da conclusão do processamento?<br>
+16 - A interface mantém padronização visual e terminológica entre as diferentes telas e funcionalidades do sistema?<br>
+17 - O sistema adota mecanismos de prevenção de erros, como validação do formato de arquivos antes do envio das imagens?<br>
 
 ## Perguntas sobre Comparação de Alternativas de Design
 
-- Qual formato de apresentação das métricas técnicas, texto, tabela ou gráfico facilita mais a compreensão das informações pelos pesquisadores e demais usuários do sistema?
-- A indicação visual de “Recomendado” no modelo DeepLabV3+ influencia a escolha do usuário durante a seleção do modelo de IA?
-- Qual organização das informações na tela de Seleção de Modelo torna o processo de escolha mais rápido e intuitivo para os usuários?
-- Os usuários demonstram maior confiança ao selecionar um modelo quando há explicações adicionais sobre precisão e velocidade?
-- Qual alternativa de design reduz mais dúvidas e hesitações durante o fluxo de seleção e processamento das imagens?
-- A forma como os resultados são exibidos permite identificar rapidamente as diferenças entre os modelos disponíveis?
+18 - Qual formato de apresentação das métricas técnicas, texto, tabela ou gráfico facilita mais a compreensão das informações pelos pesquisadores e demais usuários do sistema?<br>
+19 - A indicação visual de “Recomendado” no modelo DeepLabV3+ influencia a escolha do usuário durante a seleção do modelo de IA?<br>
+20 - Qual organização das informações na tela de Seleção de Modelo torna o processo de escolha mais rápido e intuitivo para os usuários?<br>
+21 - Os usuários demonstram maior confiança ao selecionar um modelo quando há explicações adicionais sobre precisão e velocidade?<br>
+22 - Qual alternativa de design reduz mais dúvidas e hesitações durante o fluxo de seleção e processamento das imagens?<br>
+23 - A forma como os resultados são exibidos permite identificar rapidamente as diferenças entre os modelos disponíveis?<br>
 
 ---
 
 # C — Escolher os métodos de avaliação
 
-Serão utilizados dois métodos de avaliação.
+Os métodos de avaliação foram selecionados com base nas perguntas definidas na seção anterior e nas características atuais do sistema. Como o GeoSegment AI encontra-se em fase de protótipo de alta fidelidade desenvolvido no Figma, torna-se possível realizar tanto avaliações por inspeção quanto avaliações baseadas na observação da interação dos usuários com a interface.
 
 ---
 
-## 1. Avaliação Heurística
+## Avaliação Heurística 
 
-A avaliação heurística será realizada por integrantes da equipe com conhecimento básico em IHC.
+**Tipo:** Inspeção, sem participação direta de usuários.<br>
 
-Os avaliadores irão analisar as telas do sistema utilizando as heurísticas de Nielsen, observando problemas relacionados a:
+**Objetivo:** Identificar problemas de usabilidade presentes nas telas do protótipo com base nas 10 heurísticas de usabilidade propostas por Jakob Nielsen.<br>
 
-- visibilidade do estado do sistema;
-- prevenção de erros;
-- consistência;
-- feedback;
-- clareza da interface;
-- controle do usuário;
-- navegação.
-
-### Telas avaliadas
-
+**Escopo:** Avaliação das telas:
 - Home
-- Upload de imagem
-- Seleção de modelo
-- Comparação temporal
-- Histórico
-- Sobre
+- Upload de Imagem;<br>
+- Seleção de Modelo;<br>
+- Comparação Temporal;<br>
+- Histórico;<br>
+- Sobre.<br>
 
-### Dados coletados
+**Avaliadores:** Os 5 integrantes da equipe do projeto atuarão como avaliadores, realizando a inspeção com base nos conhecimentos adquiridos na disciplina de IHC.<br>
 
-- lista de problemas encontrados;
-- heurística violada;
-- nível de severidade do problema;
-- descrição do problema.
+**Procedimento:** Cada integrante realizará individualmente a avaliação do protótipo, identificando problemas de usabilidade relacionados às heurísticas de Nielsen. Após as avaliações individuais, os resultados serão reunidos e discutidos em conjunto pela equipe para consolidar os problemas encontrados.<br>
 
----
+**Dados coletados:**
 
-## 2. Teste de Usabilidade
+- lista de problemas encontrados;<br>
+- heurística violada;<br>
+- nível de severidade do problema;<br>
+- descrição do problema.<br>
 
-O teste de usabilidade será realizado com usuários representando os perfis definidos nas personas do projeto.
+**Vantagens:** Método de rápida aplicação, baixo custo e que não exige recrutamento de usuários externos.<br>
 
-Durante o teste, os participantes deverão executar tarefas específicas enquanto os avaliadores observam suas ações.
+**Limitações:** A avaliação considera a percepção dos avaliadores e pode não representar completamente o comportamento real dos usuários durante o uso do sistema.<br>
 
-O método utilizado será observação direta com protocolo think-aloud, permitindo que os participantes verbalizem suas dificuldades e pensamentos durante o uso.
+## 2. Teste de Usabilidade com Usuários
 
-### Dados coletados
+**Tipo:** Observação em laboratório com execução de tarefas dirigidas pelos avaliadores.<br>
 
-- tempo para concluir tarefas;
-- quantidade de erros;
-- dúvidas;
-- dificuldades;
-- comentários dos participantes;
-- taxa de conclusão das tarefas.
+**Objetivo:** Identificar problemas reais de interação durante o uso do sistema, além de avaliar a eficácia, eficiência e satisfação dos usuários ao realizar as tarefas propostas.<br>
+**Escopo:** Avaliação do fluxo completo do sistema, incluindo Upload de Imagem → Seleção de Modelo → Visualização de Resultados, além da funcionalidade de Comparação Temporal.<br>
+**Participantes:** Entre 4 e 6 participantes representando os perfis definidos no projeto, incluindo analista ambiental, pesquisadora acadêmica e consultor ambiental privado.<br>
+**Ambiente:** Sessões realizadas em laboratório utilizando computador desktop com gravação de tela e áudio, ou de forma remota por plataformas como Zoom e Google Meet, com compartilhamento e gravação da tela.<br>
+**Protocolo:** Aplicação da técnica Think-Aloud (pensar em voz alta), em que os participantes verbalizam suas ações, dúvidas e percepções durante a execução das tarefas. As atividades serão apresentadas em sequência previamente definida, sem interferência direta do observador.<br>
+**Dados coletados:** Tempo de execução das tarefas, quantidade de erros cometidos, dificuldades observadas, comentários espontâneos dos participantes, momentos de hesitação ou confusão e respostas ao questionário pós-teste SUS (System Usability Scale).<br>
 
----
+### Questionário Pós-Teste – SUS (System Usability Scale)
 
-# I — Identificar as questões práticas
-
-## Participantes
-
-| Perfil | Quantidade |
-|---|---|
-| Analista ambiental | 2 |
-| Pesquisador | 1 |
-| Consultor ambiental | 1 ou 2 |
-| Avaliadores heurísticos | 3 |
+Após a realização do teste de usabilidade, os participantes responderão ao questionário SUS (System Usability Scale), proposto por John Brooke, composto por 10 questões em escala Likert de 1 a 5. A aplicação do questionário permitirá obter uma pontuação geral de usabilidade variando de 0 a 100, possibilitando uma avaliação quantitativa da experiência de uso do sistema. O SUS é amplamente utilizado e validado na literatura por fornecer resultados consistentes e comparáveis em avaliações de usabilidade.
 
 ---
 
-## Equipamentos necessários
+# I — Identificar e Administrar as Questões Práticas
 
-- computador ou notebook;
-- acesso à internet;
-- navegador atualizado;
-- ferramenta de gravação de tela;
-- protótipo do sistema no Figma.
+### Perfil e Número de Participantes
 
----
+| Persona                     | Perfil Buscado                                                              | Qtd. | Método                 |
+|-----------------------------|-----------------------------------------------------------------------------|------|------------------------|
+| Analista ambiental          | Analista ambiental ou geógrafo com experiência em monitoramento territorial | 2    | Teste com usuários     |
+| Pesquisadora acadêmica      | Pesquisador(a) de visão computacional ou áreas afins                        | 1    | Teste com usuários     |
+| Consultor ambiental privado | Consultor ambiental ou técnico de licenciamento ambiental                   | 1–2  | Teste com usuários     |
+| Avaliadores de IHC          | Integrantes da equipe com conhecimento em heurísticas de usabilidade        | 5    | Avaliação heurística   |
 
-## Ambiente da avaliação
+### Equipamentos necessários
 
-A avaliação será realizada em laboratório ou sala silenciosa com poucos ruídos e iluminação adequada.
+- Computador com acesso à internet e navegador atualizado;
+- Protótipo de alta fidelidade no Figma (link compartilhável, modo de apresentação).
+- Software de gravação de tela (OBS Studio ou gravação nativa do Zoom);
+- Formulários digitais: Termo de Consentimento Livre e Esclarecido (TCLE), questionário pré-teste e questionário SUS pós-teste;
+- Planilha de registro de observação para o avaliador anotador;
 
----
+### Tarefas para o Teste de Usabilidade
 
-## Tarefas do teste de usabilidade
+| Tarefa | Descrição da Tarefa                                                                                                   | Cenário                         | Funcionalidade                         | Persona(s)                                                        | Tela(s)                     | Perguntas               |
+|---------|------------------------------------------------------------------------------------------------------------------------|----------------------------------|----------------------------------------|-------------------------------------------------------------------|------------------------------|--------------------------|
+| T1      | Fazer upload de uma imagem aérea para iniciar uma segmentação.                                                        | 1 – Home / 2 – Upload e segmentação | Acesso inicial, upload e processamento | Analista ambiental, consultor                                     | Home / Upload de Imagem      | P1, P2, P7, P8, P13     |
+| T2      | Selecionar o modelo considerado mais adequado para a análise.                                                         | 3 – Seleção de modelo           | Seleção de redes neurais               | Pesquisadora acadêmica                                            | Seleção de Modelo            | P3, P4, P16, P17        |
+| T3      | Processar a imagem utilizando o modelo selecionado e utilizar a comparação temporal.                                  | 4 – Comparação temporal         | Comparação temporal                    | Analista ambiental, gestora de políticas públicas, consultor      | Comparação Temporal          | P4, P5, P6, P7, P10, P11 |
+| T4      | Visualizar e interpretar os resultados da segmentação.                                                                 | 4 – Comparação temporal         | Visualização e interpretação de resultados | Analista ambiental, pesquisadora acadêmica                     | Comparação Temporal          | P4, P5, P10             |
+| T5      | Localizar um processamento anterior no histórico e reabrir os resultados.                                              | 5 – Histórico e timeline        | Dashboard inicial / Histórico          | Analista ambiental, consultor                                     | Home / Histórico             | P8, P12                 |
+| T6      | Identificar quais modelos o sistema oferece e compreender suas diferenças sem auxílio externo.                         | 3 – Seleção de modelo           | Informações sobre modelos de IA        | Pesquisadora acadêmica                                            | Seleção de Modelo / Sobre    | P3, P4, P16, P17        |
 
-### Tarefa 1
-Fazer upload de uma imagem aérea para iniciar uma segmentação.
 
-### Tarefa 2
-Selecionar o modelo considerado mais adequado para a análise.
+### Recrutamento
 
-### Tarefa 3
-Processar a imagem utilizando o modelo selecionado.
+- Contato com colegas de curso, professores ou profissionais da área ambiental e de pesquisa conhecidos pelos membros da equipe.
+- **Critério de inclusão:** familiaridade mínima com ferramentas web; para perfil técnico, experiência com geoprocessamento ou IA.
+- **Critério de exclusão:** membros da equipe de desenvolvimento do GeoSegment.
 
-### Tarefa 4
-Visualizar e interpretar os resultados da segmentação.
+### Teste-Piloto
 
-### Tarefa 5
-Utilizar a funcionalidade de comparação temporal.
-
-### Tarefa 6
-Localizar um processamento anterior no histórico.
+Antes da realização das sessões com os participantes, será conduzido um teste-piloto com um integrante da equipe que não tenha participado diretamente do desenvolvimento das telas avaliadas. O objetivo dessa etapa é validar a clareza das instruções fornecidas nas tarefas, verificar o funcionamento dos recursos de gravação utilizados durante a avaliação, estimar a duração média da sessão prevista entre 30 e 45 minutos e analisar se o roteiro e o questionário pós-teste estão adequados para a aplicação definitiva.
 
 ---
 
 # D — Decidir sobre as questões éticas
 
-Durante a avaliação serão adotados alguns cuidados éticos:
+Sempre que usuários são envolvidos em uma avaliação, o avaliador deve tomar os cuidados éticos necessários. Os participantes devem ser respeitados e não podem ser prejudicados direta ou indiretamente, nem durante os experimentos, nem após a divulgação dos resultados.
 
-- participação voluntária;
-- direito de desistir a qualquer momento;
-- anonimato dos participantes;
-- uso acadêmico das gravações;
-- apresentação do termo de consentimento;
-- esclarecimento dos objetivos da pesquisa antes do início da sessão.
+### Princípios Éticos Adotados:
 
+- **Participação voluntária:** o participante pode interromper a sessão a qualquer momento sem penalidade.- **
+- **Anonimato:** os dados coletados serão tratados de forma anônima; nenhum participante será identificado nos relatórios.
+- **Consentimento informado:** todos os participantes assinarão o Termo de Consentimento Livre e Esclarecido (TCLE) antes do início da sessão.
+- **Transparência:** o objetivo do estudo será explicado claramente — avaliamos o sistema, não o usuário.
+- **Proteção de dados:** as gravações serão utilizadas exclusivamente para fins acadêmicos e descartadas após a análise.
+- **Ausência de danos:** nenhuma tarefa expõe o participante a conteúdo nocivo; o protótipo é estático e não coleta dados reais.
+
+### Conteúdo do TCLE
+
+O Termo de Consentimento deverá conter: identificação do projeto e da equipe; objetivo da avaliação; descrição das atividades e duração estimada; garantia de anonimato e direito de desistência; uso previsto dos dados coletados; e campo para assinatura/consentimento digital.
 ---
 
-# E — Avaliar e apresentar os resultados
+# E – Avaliar, Interpretar e Apresentar os Dados
 
-Após a realização da avaliação, os dados serão analisados para identificar:
+### Avaliação Heurística – Interpretação
+
+Cada avaliador registra individualmente os problemas encontrados, associando cada um a uma heurística de Nielsen, à tela afetada e a um grau de severidade:
+
+| Grau | Descrição                                                                 |
+|-------|---------------------------------------------------------------------------|
+| 0     | Não representa um problema de usabilidade                                 |
+| 1     | Problema estético ou cosmético, corrigido apenas se houver disponibilidade |
+| 2     | Problema de baixa gravidade, com menor prioridade de correção             |
+| 3     | Problema relevante, com alta prioridade de correção                       |
+| 4     | Problema crítico, que deve ser corrigido antes da disponibilização do sistema |
+
 
 - problemas recorrentes;
 - dificuldades comuns entre usuários;

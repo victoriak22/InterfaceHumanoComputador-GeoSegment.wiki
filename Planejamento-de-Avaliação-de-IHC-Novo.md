@@ -63,6 +63,23 @@ Para cada objetivo estabelecido, são definidas perguntas específicas que auxil
 - O sistema é percebido pelos usuários como uma solução mais eficiente ou vantajosa em relação às ferramentas utilizadas atualmente, como QGIS, ArcGIS e planilhas?
 - O uso do sistema contribui para tornar as atividades dos usuários mais simples e menos cansativas mentalmente quando comparado ao fluxo de trabalho atual?
 
+## Perguntas sobre Conformidade com Heurísticas
+
+- O sistema fornece informações claras e contínuas sobre o andamento do processamento, permitindo que o usuário acompanhe o estado atual das operações realizadas?
+- Os termos, mensagens e nomenclaturas utilizados na interface são compatíveis com o vocabulário e o contexto dos usuários da área ambiental?
+- O usuário possui liberdade para cancelar, corrigir ou desfazer ações realizadas incorretamente, como alterar o modelo selecionado antes da conclusão do processamento?
+- A interface mantém padronização visual e terminológica entre as diferentes telas e funcionalidades do sistema?
+- O sistema adota mecanismos de prevenção de erros, como validação do formato de arquivos antes do envio das imagens?
+
+## Perguntas sobre Comparação de Alternativas de Design
+
+- Qual formato de apresentação das métricas técnicas, texto, tabela ou gráfico facilita mais a compreensão das informações pelos pesquisadores e demais usuários do sistema?
+- A indicação visual de “Recomendado” no modelo DeepLabV3+ influencia a escolha do usuário durante a seleção do modelo de IA?
+- Qual organização das informações na tela de Seleção de Modelo torna o processo de escolha mais rápido e intuitivo para os usuários?
+- Os usuários demonstram maior confiança ao selecionar um modelo quando há explicações adicionais sobre precisão e velocidade?
+- Qual alternativa de design reduz mais dúvidas e hesitações durante o fluxo de seleção e processamento das imagens?
+- A forma como os resultados são exibidos permite identificar rapidamente as diferenças entre os modelos disponíveis?
+
 ---
 
 # C — Escolher os métodos de avaliação

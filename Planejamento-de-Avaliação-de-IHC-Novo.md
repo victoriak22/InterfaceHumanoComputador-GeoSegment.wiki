@@ -117,7 +117,7 @@ Os métodos de avaliação foram selecionados com base nas perguntas definidas n
 
 **Limitações:** A avaliação considera a percepção dos avaliadores e pode não representar completamente o comportamento real dos usuários durante o uso do sistema.<br>
 
-## 2. Teste de Usabilidade com Usuários
+## Teste de Usabilidade com Usuários
 
 **Tipo:** Observação em laboratório com execução de tarefas dirigidas pelos avaliadores.<br>
 
@@ -157,7 +157,7 @@ Após a realização do teste de usabilidade, os participantes responderão ao q
 
 | Tarefa | Descrição da Tarefa                                                                                                   | Cenário                         | Funcionalidade                         | Persona(s)                                                        | Tela(s)                     | Perguntas               |
 |---------|------------------------------------------------------------------------------------------------------------------------|----------------------------------|----------------------------------------|-------------------------------------------------------------------|------------------------------|--------------------------|
-| T1      | Fazer upload de uma imagem aérea para iniciar uma segmentação.                                                        | 1 – Home / 2 – Upload e segmentação | Acesso inicial, upload e processamento | Analista ambiental, consultor                                     | Home / Upload de Imagem      | P1, P2, P7, P8, P13     |
+| T1      | Fazer upload de uma imagem aérea para iniciar uma segmentação.                                                        | 1 – Home /<br> 2 – Upload e segmentação | Acesso inicial, upload e processamento | Analista ambiental, consultor                                     | Home / Upload de Imagem      | P1, P2, P7, P8, P13     |
 | T2      | Selecionar o modelo considerado mais adequado para a análise.                                                         | 3 – Seleção de modelo           | Seleção de redes neurais               | Pesquisadora acadêmica                                            | Seleção de Modelo            | P3, P4, P16, P17        |
 | T3      | Processar a imagem utilizando o modelo selecionado e utilizar a comparação temporal.                                  | 4 – Comparação temporal         | Comparação temporal                    | Analista ambiental, gestora de políticas públicas, consultor      | Comparação Temporal          | P4, P5, P6, P7, P10, P11 |
 | T4      | Visualizar e interpretar os resultados da segmentação.                                                                 | 4 – Comparação temporal         | Visualização e interpretação de resultados | Analista ambiental, pesquisadora acadêmica                     | Comparação Temporal          | P4, P5, P10             |
@@ -193,6 +193,7 @@ Sempre que usuários são envolvidos em uma avaliação, o avaliador deve tomar 
 ### Conteúdo do TCLE
 
 O Termo de Consentimento deverá conter: identificação do projeto e da equipe; objetivo da avaliação; descrição das atividades e duração estimada; garantia de anonimato e direito de desistência; uso previsto dos dados coletados; e campo para assinatura/consentimento digital.
+
 ---
 
 # E – Avaliar, Interpretar e Apresentar os Dados
@@ -209,12 +210,36 @@ Cada avaliador registra individualmente os problemas encontrados, associando cad
 | 3     | Problema relevante, com alta prioridade de correção                       |
 | 4     | Problema crítico, que deve ser corrigido antes da disponibilização do sistema |
 
+Durante a sessão de consolidação, os avaliadores irão discutir coletivamente os problemas identificados para definir, em consenso, o nível de severidade de cada ocorrência. Problemas apontados por dois ou mais avaliadores receberão maior prioridade, por indicarem maior recorrência e relevância durante a avaliação heurística.
 
-- problemas recorrentes;
-- dificuldades comuns entre usuários;
-- falhas de navegação;
-- problemas de compreensão da interface;
-- erros frequentes.
+### Teste de Usabilidade – Interpretação e Consolidação
+
+#### Análise dos Dados
+
+**Análise qualitativa:** Será realizada a análise das falas registradas durante a aplicação da técnica Think-Aloud, buscando identificar padrões de comportamento, dúvidas frequentes, momentos de hesitação e erros recorrentes apresentados pelos participantes durante a execução das tarefas.
+**Análise quantitativa:** Serão analisados indicadores como tempo médio de execução por tarefa, taxa de conclusão das atividades, quantidade média de erros cometidos e pontuação média obtida no questionário SUS (System Usability Scale).
+**Análise intersujeito:** Os resultados obtidos com todos os participantes serão consolidados para identificar padrões representativos do grupo, diferenciando dificuldades individuais de problemas recorrentes observados entre múltiplos usuários.
+
+### Validade do Estudo
+
+**Confiabilidade:** A avaliação utilizará um protocolo padronizado, garantindo que todos os participantes executem as mesmas tarefas e recebam as mesmas instruções durante as sessões.
+**Validade interna:** Os métodos escolhidos são adequados para avaliar a usabilidade das telas do GeoSegment AI dentro do contexto de uso definido no projeto.
+**Validade externa:** Os resultados poderão indicar tendências relevantes sobre a interação com o sistema, porém a generalização deve ser realizada com cautela devido ao número reduzido de participantes e ao recrutamento por conveniência.
+**Validade ecológica:** O protótipo desenvolvido no Figma em modo de apresentação aproxima-se da experiência do sistema real, embora não represente completamente fatores como desempenho de rede, processamento real das imagens e execução dos modelos de segmentação.
+
+### Relato dos Resultados
+
+O relatório final da avaliação deverá apresentar:
+
+- os objetivos e o escopo definidos para a avaliação;<br>
+- os métodos de avaliação utilizados e suas respectivas justificativas;<br>
+- o perfil dos participantes e dos avaliadores envolvidos no estudo;<br>
+- o resumo dos dados coletados, incluindo tabelas, resultados do questionário SUS e problemas identificados na avaliação heurística;<br>
+- a interpretação e análise dos resultados obtidos, considerando frequência, impacto e severidade dos problemas encontrados;<br>
+- uma lista consolidada dos principais problemas de IHC identificados no sistema, organizada por prioridade de correção;<br>
+- recomendações de melhorias e reprojeto para cada tela e funcionalidade avaliada.<br>
+
+
 
 Os problemas encontrados serão classificados de acordo com sua gravidade.
 
@@ -235,20 +260,7 @@ O relatório da avaliação deverá conter:
 
 ---
 
-# Cronograma
-
-| Etapa | Período |
-|---|---|
-| Preparação dos materiais | Semana 1 |
-| Avaliação heurística | Semana 2 |
-| Testes com usuários | Semana 3 |
-| Análise dos resultados | Semana 4 |
-| Relatório final | Semana 5 |
-
----
-
 # Considerações finais
 
 A avaliação de IHC do GeoSegment AI tem como objetivo identificar problemas de usabilidade e melhorar a experiência dos usuários antes da implementação final do sistema.
-
 Os métodos escolhidos permitem analisar tanto problemas potenciais da interface quanto dificuldades reais encontradas pelos usuários durante o uso do sistema.

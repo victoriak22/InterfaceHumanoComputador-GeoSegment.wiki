@@ -5,7 +5,7 @@ Este documento apresenta o planejamento da avaliação de Interação Humano-Com
 
 O GeoSegment AI é uma plataforma web desenvolvida para realizar segmentação semântica de imagens aéreas e de satélite voltadas ao monitoramento e análise do uso do solo.<br> O sistema permite que o usuário envie imagens nos formatos JPG, PNG e TIF, escolha modelos de inteligência artificial para processamento, compare resultados ao longo do tempo e acompanhe históricos de análises já realizadas.<br>
 Entre as principais funcionalidades do sistema estão:
-
+- Home;<br>
 - Upload de imagens;<br>
 - Seleção de modelos de redes neurais;<br>
 - Comparação temporal de áreas segmentadas;<br>

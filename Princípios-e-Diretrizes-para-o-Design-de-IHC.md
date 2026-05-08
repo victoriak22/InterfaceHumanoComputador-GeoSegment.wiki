@@ -96,7 +96,7 @@ A organização das informações reduz esforço cognitivo e melhora eficiência
 
 # Tela 4 — Gráficos da Comparação Temporal
 
-# **Gerar essa tela**
+<img width="1352" height="985" alt="image" src="https://github.com/user-attachments/assets/20f98a7b-026e-4063-87a7-a37ee3908f7f" />
 
 ## Princípios Aplicados
 - Conteúdo relevante e expressão adequada

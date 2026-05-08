@@ -239,25 +239,6 @@ O relatório final da avaliação deverá apresentar:
 - uma lista consolidada dos principais problemas de IHC identificados no sistema, organizada por prioridade de correção;<br>
 - recomendações de melhorias e reprojeto para cada tela e funcionalidade avaliada.<br>
 
-
-
-Os problemas encontrados serão classificados de acordo com sua gravidade.
-
----
-
-# Relatório final
-
-O relatório da avaliação deverá conter:
-
-- objetivos da avaliação;
-- métodos utilizados;
-- perfil dos participantes;
-- tarefas executadas;
-- problemas encontrados;
-- análise dos resultados;
-- sugestões de melhoria;
-- recomendações de reprojeto.
-
 ---
 
 # Considerações finais

@@ -30,30 +30,38 @@ analisar se as informações apresentadas na interface, como métricas técnicas
 - analisar a apropriação da tecnologia pelos diferentes perfis de usuários, considerando o contexto de consultoria ambiental, pesquisa acadêmica e apoio à gestão pública;
 - verificar a conformidade da interface com heurísticas de usabilidade propostas por Jakob Nielsen, principalmente em relação à visibilidade do estado do sistema, controle do usuário e clareza na comunicação dos resultados;
 - comparar alternativas de design presentes no protótipo, com foco no fluxo de seleção de modelos de IA e na apresentação das métricas técnicas exibidas ao usuário.
+
+## Justificativa e Importância
+
+A realização da avaliação é importante para garantir que o GeoSegment AI ofereça uma experiência de uso eficiente, compreensível e adequada aos diferentes perfis de usuários do sistema. Como a plataforma envolve processos técnicos relacionados à inteligência artificial e análise ambiental, é necessário verificar se os usuários conseguem compreender as funcionalidades e interpretar corretamente os resultados apresentados.
+
+Além disso, a avaliação permite identificar problemas de interação e usabilidade antes da implementação final do sistema, reduzindo dificuldades de uso, erros operacionais e possíveis interpretações incorretas das informações geradas pela IA. Também possibilita verificar se o fluxo do sistema é intuitivo e se a interface auxilia o usuário na tomada de decisão durante a escolha dos modelos de segmentação.
+
+Outro ponto relevante é avaliar se as métricas técnicas e os resultados apresentados são comunicados de forma clara, facilitando tanto o uso por especialistas quanto por usuários com menor conhecimento técnico. Dessa forma, a avaliação contribui para melhorar a eficiência do sistema, aumentar a confiabilidade das análises realizadas e tornar a ferramenta mais acessível e adequada ao contexto de aplicação ambiental e acadêmica.
+
 ---
 
 # E — Explorar as perguntas da avaliação
 
-As perguntas abaixo serão utilizadas para orientar a avaliação.
+Para cada objetivo estabelecido, são definidas perguntas específicas que auxiliam na condução da avaliação e na análise dos resultados obtidos. Essas perguntas levam em consideração os perfis das personas e as atividades realizadas por cada tipo de usuário.
 
-## Perguntas sobre interação e usabilidade
+## Perguntas sobre Problemas na Interação e Interface
 
-- O usuário consegue fazer upload da imagem sem ajuda?
-- O sistema informa claramente quando a imagem está sendo processada?
-- O usuário entende qual modelo de IA deve escolher?
-- O botão de processamento é fácil de localizar?
-- O usuário consegue interpretar o resultado da segmentação?
-- As informações da tela são organizadas de forma compreensível?
-- O usuário consegue acessar o histórico facilmente?
-- A funcionalidade de comparação temporal é fácil de utilizar?
+- O usuário consegue realizar o envio de imagens nos formatos (.tif, .png e .jpg) sem necessidade de orientação prévia? Quantos erros ou tentativas incorretas ocorrem durante essa tarefa?
+- O feedback apresentado pelo sistema durante o processo de upload, como “aguardando”, “processando” e “concluído”, é suficientemente visível e compreensível para o analista ambiental?
+- O usuário consegue identificar e selecionar o modelo de IA mais adequado (DeepLabV3+ ou V2) a partir das informações exibidas na tela de Seleção de Modelo?
+- As métricas apresentadas pelo sistema, como precisão e velocidade de processamento, são compreendidas por usuários com menor conhecimento técnico, como o consultor ambiental privado e a gestora de políticas públicas?
+- O recurso de Comparação Temporal pode ser ativado corretamente sem gerar ambiguidades? O usuário compreende quais informações ou imagens estão sendo comparadas?
+- O histórico de processamentos disponível na tela Home permite que o usuário localize e retome atividades anteriores de maneira simples e eficiente?
+- Quais elementos da interface provocam dúvidas, hesitação ou induzem o usuário a cometer erros durante a navegação e execução das tarefas?- 
+- O usuário consegue compreender claramente qual deve ser a próxima ação a ser realizada em cada etapa do sistema?
 
-## Perguntas sobre experiência do usuário
+## Perguntas sobre Apropriação de Tecnologia
 
-- O sistema transmite confiança?
-- A interface parece organizada?
-- O usuário sente dificuldade durante a navegação?
-- O sistema reduz o trabalho manual do usuário?
-- Os usuários consideram o sistema útil para suas atividades?
+- O consultor ambiental privado consegue realizar a exportação dos dados de cobertura vegetal de forma autônoma para utilização em laudos técnicos?
+- A gestora de políticas públicas consegue compreender os gráficos e o resumo textual gerados pelo sistema para apoiar apresentações e discussões em reuniões?
+- O sistema é percebido pelos usuários como uma solução mais eficiente ou vantajosa em relação às ferramentas utilizadas atualmente, como QGIS, ArcGIS e planilhas?
+- O uso do sistema contribui para tornar as atividades dos usuários mais simples e menos cansativas mentalmente quando comparado ao fluxo de trabalho atual?
 
 ---
 

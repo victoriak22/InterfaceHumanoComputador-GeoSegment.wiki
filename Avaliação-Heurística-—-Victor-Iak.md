@@ -1,5 +1,3 @@
-# Avaliação Heurística — Avaliador 3
-
 ## 1. Visibilidade do status do sistema
 
 ### Verificação

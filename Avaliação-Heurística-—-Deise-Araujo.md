@@ -398,6 +398,8 @@ Adicionar validação visual para tipos de arquivos aceitos e limites de upload.
 **Exemplo da aplicação:** ausência de alertas preventivos antes do envio.
 
 <img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+<img width="1419" height="726" alt="image" src="https://github.com/user-attachments/assets/beb3ad3e-37fd-414c-87b4-f87c4a667c38" />
+
 
 ---
 

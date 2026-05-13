@@ -143,7 +143,7 @@ As mensagens são compreensíveis, porém poderiam oferecer instruções mais co
 Após erro de upload, o sistema não apresenta botão direto para reenviar a imagem.
 
 ### Print sugerido
-<img width="1444" height="689" alt="image" src="https://github.com/user-attachments/assets/4b6ba5fe-c430-4833-a27f-c6794a014555" />
+<img width="1431" height="689" alt="image" src="https://github.com/user-attachments/assets/9e35677e-0dd4-408d-9539-d68267d1a072" />
 
 ---
 

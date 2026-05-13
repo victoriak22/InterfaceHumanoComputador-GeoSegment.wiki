@@ -273,3 +273,557 @@ A navegação pode ser interrompida ou alterada facilmente pelo menu lateral.
 **Exemplo da aplicação:** possibilidade de sair da página a qualquer momento.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 4 — Consistência e Padronização
+
+> **Definição:** Os usuários não devem precisar adivinhar se diferentes palavras, situações ou ações significam a mesma coisa.
+>
+> **Verificação:** O sistema mantém padrões visuais e funcionais consistentes?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+O layout segue o mesmo padrão visual encontrado nas demais telas, utilizando a mesma paleta de cores, menus laterais e estrutura de cards.
+
+**Exemplo da aplicação:** consistência entre menu lateral, títulos e componentes visuais.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os botões, campos e áreas interativas seguem o mesmo estilo visual adotado em todo o sistema.
+
+**Exemplo da aplicação:** utilização consistente das cores verdes, bordas arredondadas e tipografia padronizada.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os cards de modelos utilizam o mesmo padrão visual aplicado nos demais elementos do sistema, facilitando reconhecimento e aprendizado da interface.
+
+**Exemplo da aplicação:** bordas, espaçamentos e botões padronizados entre os cards.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os gráficos, indicadores e cards seguem a mesma identidade visual da plataforma, mantendo coerência entre as telas.
+
+**Exemplo da aplicação:** uso consistente de cores, ícones e estilos tipográficos.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os registros históricos mantêm a mesma organização visual da Home, reforçando a familiaridade da navegação.
+
+**Exemplo da aplicação:** estrutura de cards semelhante à utilizada em segmentações recentes.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página mantém os mesmos padrões de layout, espaçamento e identidade visual presentes nas demais seções do sistema.
+
+**Exemplo da aplicação:** tipografia e menu lateral consistentes com o restante da plataforma.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 5 — Prevenção de Erros
+
+> **Definição:** O sistema deve prevenir problemas antes que eles aconteçam.
+>
+> **Verificação:** Existem mecanismos para evitar erros do usuário?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interface apresenta apenas ações relevantes e bem organizadas, reduzindo a chance de cliques incorretos ou navegação confusa.
+
+**Exemplo da aplicação:** menu lateral claro e organizado.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora o sistema oriente o envio de imagens, não há mensagens preventivas claras sobre formatos inválidos ou tamanho máximo permitido.
+
+**Boa prática sugerida:**  
+Adicionar validação visual para tipos de arquivos aceitos e limites de upload.
+
+**Exemplo da aplicação:** ausência de alertas preventivos antes do envio.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+A seleção visual ativa evita dúvidas sobre qual modelo será utilizado no processamento.
+
+**Exemplo da aplicação:** destaque verde no modelo selecionado.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema não apresenta confirmação antes de iniciar processamentos potencialmente demorados.
+
+**Boa prática sugerida:**  
+Adicionar confirmação ou aviso antes de iniciar comparações.
+
+**Exemplo da aplicação:** ausência de confirmação antes do processamento.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+As informações históricas são exibidas de forma organizada, minimizando interpretações incorretas.
+
+**Exemplo da aplicação:** dados organizados em cards padronizados.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela possui caráter informativo e não apresenta ações críticas que possam gerar erros.
+
+**Exemplo da aplicação:** página apenas para consulta de informações.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 6 — Reconhecimento em vez de Memorização
+
+> **Definição:** O sistema deve minimizar a necessidade de memorização, deixando opções e informações visíveis.
+>
+> **Verificação:** Os usuários conseguem reconhecer ações e informações facilmente?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+As principais funcionalidades ficam visíveis no menu lateral e os projetos recentes permanecem acessíveis em cards.
+
+**Exemplo da aplicação:** menu lateral sempre visível.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os elementos de upload possuem ícones e instruções claras, reduzindo necessidade de memorização.
+
+**Exemplo da aplicação:** área visual de arrastar e soltar arquivos.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora os modelos estejam visíveis, usuários iniciantes podem não reconhecer facilmente suas diferenças.
+
+**Boa prática sugerida:**  
+Adicionar descrições resumidas abaixo de cada modelo.
+
+**Exemplo da aplicação:** modelos apresentados apenas pelo nome técnico.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os indicadores visuais e métricas tornam os resultados fáceis de interpretar sem necessidade de lembrar valores anteriores.
+
+**Exemplo da aplicação:** percentuais e indicadores coloridos de alteração.
+
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+As análises anteriores ficam disponíveis visualmente, evitando que o usuário precise memorizar dados passados.
+
+**Exemplo da aplicação:** histórico completo com miniaturas e datas.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+As informações estão organizadas em blocos visíveis e bem separados.
+
+**Exemplo da aplicação:** divisão clara por tópicos.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+## Resumo da Heurística
+
+| Tela | Status |
+|---|---|
+| Home | Atendida |
+| Upload de Imagem | Atendida |
+| Seleção de Modelo | Parcialmente Atendida |
+| Comparação Temporal | Atendida |
+| Histórico | Atendida |
+| Sobre | Atendida |
+
+---
+
+# Heurística 7 — Flexibilidade e Eficiência de Uso
+
+> **Definição:** O sistema deve permitir eficiência tanto para usuários iniciantes quanto experientes.
+>
+> **Verificação:** O sistema oferece formas rápidas e flexíveis de interação?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+O acesso rápido às funcionalidades principais melhora a eficiência da navegação.
+
+**Exemplo da aplicação:** atalhos visuais no menu lateral.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+O suporte ao arrastar e soltar arquivos acelera o processo de envio.
+
+**Exemplo da aplicação:** upload por drag and drop.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+A troca rápida entre modelos facilita testes e comparações.
+
+**Exemplo da aplicação:** seleção instantânea entre modelos disponíveis.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os resultados são organizados visualmente para rápida interpretação.
+
+**Exemplo da aplicação:** métricas resumidas em cards.
+
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O histórico é organizado, porém não possui filtros ou pesquisa para localizar análises rapidamente.
+
+**Boa prática sugerida:**  
+Adicionar busca e filtros por data ou modelo.
+
+**Exemplo da aplicação:** ausência de campo de pesquisa.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A estrutura da página facilita leitura rápida das informações.
+
+**Exemplo da aplicação:** organização em blocos objetivos.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 8 — Estética e Design Minimalista
+
+> **Definição:** Interfaces não devem conter informações irrelevantes ou excessivas.
+>
+> **Verificação:** O design apresenta apenas elementos necessários?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela apresenta apenas informações essenciais, sem excesso visual.
+
+**Exemplo da aplicação:** organização limpa dos cards e menu.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interface de upload é objetiva e direciona o usuário claramente para a ação principal.
+
+**Exemplo da aplicação:** foco visual na área de envio.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os modelos são exibidos de forma organizada e sem excesso de informações técnicas.
+
+**Exemplo da aplicação:** cards limpos e bem distribuídos.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+A quantidade de métricas e gráficos pode gerar sobrecarga visual em alguns momentos.
+
+**Boa prática sugerida:**  
+Organizar métricas em seções recolhíveis ou tabs.
+
+**Exemplo da aplicação:** múltiplos cards e gráficos simultâneos.
+
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os registros são apresentados de forma limpa e organizada.
+
+**Exemplo da aplicação:** grid simples e objetivo.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+As informações estão divididas em blocos claros, evitando excesso textual contínuo.
+
+**Exemplo da aplicação:** separação visual por seções.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+## Resumo da Heurística
+
+| Tela | Status |
+|---|---|
+| Home | Atendida |
+| Upload de Imagem | Atendida |
+| Seleção de Modelo | Atendida |
+| Comparação Temporal | Parcialmente Atendida |
+| Histórico | Atendida |
+| Sobre | Atendida |
+
+---
+
+# Heurística 9 — Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
+
+> **Definição:** As mensagens de erro devem ser claras e indicar soluções.
+>
+> **Verificação:** O sistema auxilia o usuário na recuperação de erros?
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema informa estados básicos, mas não apresenta mensagens detalhadas para falhas de upload.
+
+**Boa prática sugerida:**  
+Adicionar mensagens específicas indicando causa do erro e possíveis soluções.
+
+**Exemplo da aplicação:** ausência de feedback detalhado em falhas de envio.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Não há mensagens orientando o usuário caso ocorra falha no processamento.
+
+**Boa prática sugerida:**  
+Exibir mensagens de erro com sugestões de nova tentativa.
+
+**Exemplo da aplicação:** ausência de tratamento visual de erros.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+
+---
+
+# Heurística 10 — Ajuda e Documentação
+
+> **Definição:** O sistema deve oferecer ajuda acessível e documentação quando necessário.
+>
+> **Verificação:** Existem informações de suporte e orientação disponíveis?
+
+---
+
+## Tela: Home
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora a interface seja intuitiva, não há seção de ajuda rápida ou tutorial inicial para novos usuários.
+
+**Boa prática sugerida:**  
+Adicionar onboarding ou guia introdutório.
+
+**Exemplo da aplicação:** ausência de ajuda contextual na tela inicial.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página apresenta informações sobre propósito, tecnologias e funcionalidades do sistema, servindo como documentação básica.
+
+**Exemplo da aplicação:** descrição organizada das funcionalidades e objetivos da plataforma.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+

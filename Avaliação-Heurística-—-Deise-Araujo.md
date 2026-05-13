@@ -1,0 +1,104 @@
+# Heurística 1 — Visibilidade do Status do Sistema
+
+> **Definição:** O sistema deve sempre manter os usuários informados sobre o que está acontecendo, através de feedback apropriado em um tempo razoável.
+>
+> **Verificação:** Os usuários são mantidos informados sobre o progresso do sistema com apropriado feedback em um tempo razoável?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+O menu lateral destaca em verde a seção ativa, mantendo o usuário sempre orientado sobre onde está no sistema. Os cards de segmentações recentes exibem nome do projeto, data e badge com o modelo utilizado, fornecendo visibilidade imediata do estado das análises disponíveis.
+
+**Exemplo da aplicação:** menu lateral com item "Home" destacado em verde e cards com informações de status visíveis. 
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" /> 
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O painel lateral exibe o status "Aguardando upload", informando o estado atual do sistema. No entanto, durante o carregamento do arquivo não há barra de progresso ou indicador visual contínuo, deixando o usuário sem feedback enquanto a imagem é enviada.
+
+**Boa prática sugerida:**  
+Adicionar barra de progresso visível na área de upload durante o carregamento do arquivo, com percentual ou animação indicando que o sistema está processando.
+
+**Exemplo da aplicação:** painel direito com status "Aguardando upload" sem indicador de progresso durante o envio.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+O modelo selecionado é destacado visualmente com borda verde, deixando claro ao usuário qual opção está ativa. O botão de processamento atualiza seu rótulo dinamicamente para refletir o modelo escolhido (ex: "Processar com DeepLabV3+"), reforçando o feedback de estado de forma clara e imediata.
+
+**Exemplo da aplicação:** card do modelo DeepLabV3+ com borda verde de seleção ativa e botão "Processar com DeepLabV3+" refletindo a escolha.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os resultados são apresentados com indicadores visuais claros: cards coloridos com percentuais de mudança (+12,4% Expansão Urbana, -7,6% Desmatamento), período de tempo analisado, área total e área alterada. O usuário tem visibilidade completa do que foi processado e dos resultados gerados.
+
+**Exemplo da aplicação:** cards de "Mudanças Detectadas" com percentuais, indicadores coloridos e métricas de área e período.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os cards exibem claramente as informações de cada análise: miniatura da imagem, nome do projeto, data de criação e badge com o modelo utilizado. O menu lateral destaca "Histórico" como seção ativa, orientando o usuário sobre onde está no sistema.
+
+**Exemplo da aplicação:** grid de cards com miniaturas, nomes, datas e badges de modelo; menu lateral com "Histórico" em verde.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O menu lateral destaca "Sobre" como seção ativa. No entanto, para uma página com múltiplas seções (Propósito, Funcionalidades, Tecnologia), não há indicador de progresso de scroll ou âncora ativa que oriente o usuário sobre em qual parte do conteúdo está posicionado.
+
+**Boa prática sugerida:**  
+Adicionar navegação interna com âncoras destacadas e indicador da seção ativa conforme o usuário rola a página, similar a um sumário lateral fixo.
+
+**Exemplo da aplicação:** menu lateral com "Sobre" destacado, sem indicador de seção ativa dentro da própria página.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+## Resumo da Heurística
+
+| Tela | Status |
+|---|---|
+| Home | Atendida |
+| Upload de Imagem | Parcialmente Atendida |
+| Seleção de Modelo | Atendida |
+| Comparação Temporal | Atendida |
+| Histórico | Atendida |
+| Sobre | Parcialmente Atendida |

@@ -6,22 +6,28 @@
 
 ## Tela: Home
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Os elementos principais da tela inicial estão organizados de forma clara, permitindo identificação rápida das funcionalidades disponíveis e dos projetos recentes.
+A página inicial apresenta informações relevantes sobre análises recentes, porém não existe atualização automática ou indicação temporal de última sincronização dos dados exibidos.
+
+**Boa prática sugerida:**  
+Adicionar informação de “última atualização” ou atualização dinâmica dos cards.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
 
 ---
 
 ## Tela: Upload de Imagem
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-A tela informa o estado inicial do upload, porém não existem mensagens detalhadas em casos de erro ou falha no envio do arquivo.
+A tela apresenta claramente o estado inicial do sistema e mantém a área de upload destacada visualmente. A disposição dos elementos permite ao usuário compreender rapidamente a ação esperada.
 
-**Boa prática sugerida:**  
-Adicionar mensagens de erro específicas e orientações para resolução de problemas durante o upload.
+**Exemplo da aplicação:** área centralizada de upload com indicação textual do estado atual.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
 
 ---
 
@@ -30,34 +36,50 @@ Adicionar mensagens de erro específicas e orientações para resolução de pro
 **Status:** Atendida
 
 **Justificativa:**  
-A mudança visual do modelo selecionado permite identificar imediatamente qual opção está ativa, reduzindo ambiguidades na interação.
+O sistema fornece feedback imediato quando um modelo é selecionado, utilizando mudança de borda, contraste e atualização textual no botão principal.
+
+**Exemplo da aplicação:** alteração visual instantânea após selecionar um modelo de segmentação.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
 
 ---
 
 ## Tela: Comparação Temporal
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Os resultados processados são apresentados com indicadores numéricos e gráficos claros, permitindo boa percepção das mudanças detectadas.
+Apesar dos resultados finais serem apresentados de forma clara, durante o processamento das comparações não há indicação do tempo restante ou do estágio atual da análise.
+
+**Boa prática sugerida:**  
+Exibir etapas do processamento, como “Comparando imagens”, “Gerando métricas” e “Finalizando análise”.
+
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
 
 ---
 
 ## Tela: Histórico
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-As análises anteriores são exibidas adequadamente, mas não há filtro visual indicando ordenação, atualização recente ou status das análises concluídas.
+Os registros anteriores apresentam miniaturas, datas e identificação dos modelos utilizados, oferecendo clareza sobre as análises realizadas anteriormente.
 
-**Boa prática sugerida:**  
-Adicionar filtros, ordenação e badges de status para facilitar o acompanhamento das análises.
+**Exemplo da aplicação:** cards organizados contendo resumo visual das análises salvas.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
 
 ---
 
 ## Tela: Sobre
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-A página mantém consistência visual e apresenta informações organizadas de maneira compreensível para o usuário.
+Embora a página possua conteúdo organizado, a navegação longa pode dificultar a percepção do posicionamento do usuário dentro da tela.
+
+**Boa prática sugerida:**  
+Adicionar menu interno fixo ou indicador de seção ativa durante a rolagem.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

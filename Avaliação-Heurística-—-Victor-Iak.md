@@ -6,43 +6,55 @@
 
 ## Tela: Home
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-A página inicial apresenta informações relevantes sobre análises recentes, porém não existe atualização automática ou indicação temporal de última sincronização dos dados exibidos.
+A interface inicial fornece visão rápida dos projetos recentes e apresenta hierarquia visual adequada para identificação das informações mais importantes.
 
-**Boa prática sugerida:**  
-Adicionar informação de “última atualização” ou atualização dinâmica dos cards.
+**Exemplo da aplicação:** organização em cards e destaque da navegação ativa.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
 
 ---
 
 ## Tela: Upload de Imagem
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-A tela apresenta claramente o estado inicial do sistema e mantém a área de upload destacada visualmente. A disposição dos elementos permite ao usuário compreender rapidamente a ação esperada.
+O sistema informa o estado inicial do upload, mas não apresenta confirmação clara após o envio da imagem ou validação visual do arquivo carregado.
+
+**Boa prática sugerida:**  
+Exibir preview imediato da imagem enviada e mensagem de confirmação do upload concluído.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
 
 ---
 
 ## Tela: Seleção de Modelo
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-O sistema fornece feedback imediato quando um modelo é selecionado, utilizando mudança de borda, contraste e atualização textual no botão principal.
+Os modelos possuem destaque visual ao serem selecionados, porém não existe descrição do tempo estimado de processamento ou impacto da escolha realizada.
+
+**Boa prática sugerida:**  
+Adicionar informações complementares sobre desempenho e tempo médio de execução de cada modelo.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
 
 ---
 
 ## Tela: Comparação Temporal
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-Apesar dos resultados finais serem apresentados de forma clara, durante o processamento das comparações não há indicação do tempo restante ou do estágio atual da análise.
+A apresentação dos dados utiliza indicadores visuais eficientes, gráficos e métricas resumidas, permitindo rápida compreensão dos resultados gerados.
 
-**Boa prática sugerida:**  
-Exibir etapas do processamento, como “Comparando imagens”, “Gerando métricas” e “Finalizando análise”.
+**Exemplo da aplicação:** cards coloridos indicando crescimento ou redução nas áreas analisadas.
+
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---
 
@@ -51,16 +63,21 @@ Exibir etapas do processamento, como “Comparando imagens”, “Gerando métri
 **Status:** Atendida
 
 **Justificativa:**  
-Os registros anteriores apresentam miniaturas, datas e identificação dos modelos utilizados, oferecendo clareza sobre as análises realizadas anteriormente.
+O usuário consegue visualizar rapidamente suas análises anteriores através das miniaturas e informações resumidas exibidas nos cards.
+
+**Exemplo da aplicação:** visualização clara das análises armazenadas.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
 
 ---
 
 ## Tela: Sobre
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-Embora a página possua conteúdo organizado, a navegação longa pode dificultar a percepção do posicionamento do usuário dentro da tela.
+A página comunica adequadamente o objetivo do sistema e mantém consistência visual com as demais telas, auxiliando a orientação do usuário.
 
-**Boa prática sugerida:**  
-Adicionar menu interno fixo ou indicador de seção ativa durante a rolagem.
+**Exemplo da aplicação:** separação organizada das informações institucionais e técnicas.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

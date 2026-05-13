@@ -62,7 +62,8 @@ A maior parte da interface mantém um padrão visual consistente.
 Os menus, cards e gráficos seguem o mesmo estilo visual entre as páginas.
 
 ### Print sugerido
-Tela: Comparação Temporal
+<img width="1442" height="553" alt="image" src="https://github.com/user-attachments/assets/ea4587a7-26c1-4302-a53f-e1d9ce458c7e" /><img width="1433" height="822" alt="image" src="https://github.com/user-attachments/assets/959df123-d12a-4f78-987c-fbee0270a204" />
+<img width="1420" height="862" alt="image" src="https://github.com/user-attachments/assets/6d1c5fdd-a0da-4bf3-a37f-26f04b596b4c" />
 
 ---
 

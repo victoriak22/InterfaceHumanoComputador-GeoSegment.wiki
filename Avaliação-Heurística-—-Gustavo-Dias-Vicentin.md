@@ -1,4 +1,4 @@
-# Avaliação Heurística — Avaliador 2
+# Avaliação Heurística — Gustavo Dias Vicentin
 
 ## 1. Visibilidade do status do sistema
 

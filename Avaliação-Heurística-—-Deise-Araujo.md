@@ -91,14 +91,93 @@ Adicionar navegação interna com âncoras destacadas e indicador da seção ati
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
 
 ---
+# Heurística 2 — Correspondência entre o Sistema e o Mundo Real
 
-## Resumo da Heurística
+> **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.
+>
+> **Verificação:** Os termos, ícones e fluxos utilizados são compreensíveis e próximos da realidade do usuário?
 
-| Tela | Status |
-|---|---|
-| Home | Atendida |
-| Upload de Imagem | Parcialmente Atendida |
-| Seleção de Modelo | Atendida |
-| Comparação Temporal | Atendida |
-| Histórico | Atendida |
-| Sobre | Parcialmente Atendida |
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os elementos apresentados utilizam linguagem clara e familiar ao contexto de sensoriamento remoto e análise ambiental, como “Segmentações Recentes”, “Projetos” e “Modelos”. Os cards organizam as informações de forma semelhante a painéis de monitoramento conhecidos pelos usuários.
+
+**Exemplo da aplicação:** utilização de termos compreensíveis e organização visual semelhante a dashboards reais.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A área de upload utiliza metáforas visuais já conhecidas, como arrastar arquivos para envio (“drag and drop”), além de mensagens simples e diretas como “Selecione uma imagem”.
+
+**Exemplo da aplicação:** área de upload com comportamento semelhante a serviços populares de armazenamento em nuvem.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora os modelos estejam organizados visualmente, nomes técnicos como “DeepLabV3+” e “U-Net” podem não ser claros para usuários sem conhecimento em inteligência artificial.
+
+**Boa prática sugerida:**  
+Adicionar descrições simplificadas ou tooltips explicando a finalidade e diferença entre os modelos.
+
+**Exemplo da aplicação:** nomes técnicos exibidos sem explicação complementar.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+A apresentação dos resultados utiliza conceitos próximos da realidade do usuário, como porcentagens de alteração, períodos comparativos e indicadores de crescimento ou redução.
+
+**Exemplo da aplicação:** exibição de métricas como “Expansão Urbana” e “Desmatamento” em formato visual intuitivo.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+A organização cronológica das análises segue uma lógica natural e familiar, semelhante a históricos encontrados em plataformas de arquivos e sistemas de monitoramento.
+
+**Exemplo da aplicação:** cards exibindo data, imagem e modelo utilizado.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+As informações institucionais e descrições de funcionalidades utilizam linguagem clara, explicando o propósito do sistema de forma acessível.
+
+**Exemplo da aplicação:** seções organizadas em tópicos como “Propósito” e “Tecnologias”.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---

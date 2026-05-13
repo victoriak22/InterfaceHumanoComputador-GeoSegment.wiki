@@ -547,19 +547,6 @@ As informações estão organizadas em blocos visíveis e bem separados.
 
 ---
 
-## Resumo da Heurística
-
-| Tela | Status |
-|---|---|
-| Home | Atendida |
-| Upload de Imagem | Atendida |
-| Seleção de Modelo | Parcialmente Atendida |
-| Comparação Temporal | Atendida |
-| Histórico | Atendida |
-| Sobre | Atendida |
-
----
-
 # Heurística 7 — Flexibilidade e Eficiência de Uso
 
 > **Definição:** O sistema deve permitir eficiência tanto para usuários iniciantes quanto experientes.
@@ -738,19 +725,6 @@ As informações estão divididas em blocos claros, evitando excesso textual con
 
 ---
 
-## Resumo da Heurística
-
-| Tela | Status |
-|---|---|
-| Home | Atendida |
-| Upload de Imagem | Atendida |
-| Seleção de Modelo | Atendida |
-| Comparação Temporal | Parcialmente Atendida |
-| Histórico | Atendida |
-| Sobre | Atendida |
-
----
-
 # Heurística 9 — Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
 
 > **Definição:** As mensagens de erro devem ser claras e indicar soluções.
@@ -759,19 +733,53 @@ As informações estão divididas em blocos claros, evitando excesso textual con
 
 ---
 
+## Tela: Home
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+A tela inicial possui navegação simples e organizada, porém não apresenta mensagens orientativas caso ocorra falha ao carregar projetos ou análises recentes.
+
+**Boa prática sugerida:**  
+Adicionar mensagens de erro amigáveis e ações de recuperação, como “Tentar novamente”.
+
+**Exemplo da aplicação:** ausência de feedback de erro na listagem inicial.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+
 ## Tela: Upload de Imagem
 
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-O sistema informa estados básicos, mas não apresenta mensagens detalhadas para falhas de upload.
+O sistema exibe alerta ao usuário quando um arquivo inválido é enviado, indicando os formatos aceitos (JPG, PNG ou TIF). Entretanto, a mensagem aparece em um alerta genérico do navegador, sem detalhamento visual integrado à interface.
 
 **Boa prática sugerida:**  
-Adicionar mensagens específicas indicando causa do erro e possíveis soluções.
+Substituir alertas nativos por mensagens estilizadas dentro da aplicação, indicando claramente o erro e possíveis soluções.
 
-**Exemplo da aplicação:** ausência de feedback detalhado em falhas de envio.
+**Exemplo da aplicação:** mensagem de erro ao enviar arquivo em formato inválido.
 
+<img width="1409" height="717" alt="image" src="https://github.com/user-attachments/assets/7377105d-08f9-492c-97d2-7895c234369d" />
 <img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora a seleção visual dos modelos seja clara, não há mensagens explicativas caso o usuário tente avançar sem selecionar um modelo válido.
+
+**Boa prática sugerida:**  
+Adicionar mensagens orientativas como “Selecione um modelo antes de continuar”.
+
+**Exemplo da aplicação:** ausência de feedback de erro relacionado à escolha do modelo.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
 
 ---
 
@@ -791,6 +799,35 @@ Exibir mensagens de erro com sugestões de nova tentativa.
 
 ---
 
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O histórico apresenta as análises anteriores corretamente, porém não há mensagens de recuperação caso ocorra falha no carregamento dos registros.
+
+**Boa prática sugerida:**  
+Adicionar feedback visual para histórico vazio ou erro de carregamento.
+
+**Exemplo da aplicação:** ausência de mensagens de recuperação no histórico.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela possui apenas conteúdo informativo, reduzindo significativamente a ocorrência de erros de interação.
+
+**Exemplo da aplicação:** página informativa sem ações críticas.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
 # Heurística 10 — Ajuda e Documentação
 
 > **Definição:** O sistema deve oferecer ajuda acessível e documentação quando necessário.
@@ -804,14 +841,75 @@ Exibir mensagens de erro com sugestões de nova tentativa.
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Embora a interface seja intuitiva, não há seção de ajuda rápida ou tutorial inicial para novos usuários.
+A interface inicial é intuitiva, porém não apresenta tutorial, onboarding ou explicações rápidas sobre as funcionalidades disponíveis.
 
 **Boa prática sugerida:**  
-Adicionar onboarding ou guia introdutório.
+Adicionar guia introdutório ou seção “Primeiros Passos”.
 
 **Exemplo da aplicação:** ausência de ajuda contextual na tela inicial.
 
 <img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A área de upload informa os formatos suportados e orienta claramente o usuário sobre como enviar arquivos.
+
+**Exemplo da aplicação:** instruções visíveis para envio de imagens JPG, PNG e TIF.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os modelos são apresentados visualmente, mas sem documentação explicando suas diferenças ou aplicações ideais.
+
+**Boa prática sugerida:**  
+Adicionar descrições resumidas ou botão de ajuda para cada modelo.
+
+**Exemplo da aplicação:** ausência de explicações técnicas simplificadas.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os resultados são apresentados visualmente, mas faltam orientações explicando o significado detalhado das métricas e gráficos.
+
+**Boa prática sugerida:**  
+Adicionar tooltips ou seção explicativa sobre indicadores e métricas.
+
+**Exemplo da aplicação:** ausência de ajuda contextual nos gráficos e resultados.
+
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O histórico é simples de navegar, porém não possui explicações sobre filtros, organização ou recuperação de análises antigas.
+
+**Boa prática sugerida:**  
+Adicionar orientações rápidas ou ajuda contextual sobre uso do histórico.
+
+**Exemplo da aplicação:** ausência de documentação auxiliar na tela de histórico.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
 
 ---
 
@@ -820,12 +918,10 @@ Adicionar onboarding ou guia introdutório.
 **Status:** Atendida
 
 **Justificativa:**  
-A página apresenta informações sobre propósito, tecnologias e funcionalidades do sistema, servindo como documentação básica.
+A página apresenta informações sobre propósito, tecnologias e funcionalidades do sistema, funcionando como documentação básica da plataforma.
 
-**Exemplo da aplicação:** descrição organizada das funcionalidades e objetivos da plataforma.
+**Exemplo da aplicação:** descrição organizada das funcionalidades e objetivos do sistema.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
 
 ---
-
-

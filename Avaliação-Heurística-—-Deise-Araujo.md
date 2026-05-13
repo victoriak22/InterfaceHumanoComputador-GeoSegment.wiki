@@ -53,13 +53,15 @@ O modelo selecionado é destacado visualmente com borda verde, deixando claro ao
 **Status:** Atendida
 
 **Justificativa:**  
-Os resultados são apresentados com indicadores visuais claros: cards coloridos com percentuais de mudança (+12,4% Expansão Urbana, -7,6% Desmatamento), período de tempo analisado, área total e área alterada. O usuário tem visibilidade completa do que foi processado e dos resultados gerados.
+Os resultados são apresentados com indicadores visuais claros: cards coloridos com percentuais de mudança (+12,4% Expansão Urbana, -7,6% Desmatamento), período de tempo analisado, área total e área alterada. O usuário tem visibilidade completa do que foi processado e dos resultados gerados. A tela de insights complementa o feedback visual exibindo gráficos comparativos, distribuição do uso do solo e resumo textual das mudanças detectadas automaticamente.
 
 **Exemplo da aplicação:** cards de "Mudanças Detectadas" com percentuais, indicadores coloridos e métricas de área e período.
 
 <img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
 <img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---
 
@@ -390,7 +392,7 @@ A interface apresenta apenas ações relevantes e bem organizadas, reduzindo a c
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Embora o sistema oriente o envio de imagens, não há mensagens preventivas claras sobre formatos inválidos ou tamanho máximo permitido.
+Embora o sistema possua validação básica para formatos inválidos, ainda não apresenta mensagens preventivas completas sobre tamanho máximo ou restrições antes do envio.
 
 **Boa prática sugerida:**  
 Adicionar validação visual para tipos de arquivos aceitos e limites de upload.
@@ -513,11 +515,12 @@ Adicionar descrições resumidas abaixo de cada modelo.
 **Status:** Atendida
 
 **Justificativa:**  
-Os indicadores visuais e métricas tornam os resultados fáceis de interpretar sem necessidade de lembrar valores anteriores.
+Os indicadores visuais e métricas tornam os resultados fáceis de interpretar sem exigir que o usuário memorize valores anteriores. Os gráficos, legendas e resumos textuais reforçam a compreensão imediata das informações apresentadas.
 
 **Exemplo da aplicação:** percentuais e indicadores coloridos de alteração.
 
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---
 
@@ -599,11 +602,12 @@ A troca rápida entre modelos facilita testes e comparações.
 **Status:** Atendida
 
 **Justificativa:**  
-Os resultados são organizados visualmente para rápida interpretação.
+Os resultados são organizados visualmente para rápida interpretação. A exportação rápida em PDF, PNG e CSV aumenta a eficiência para usuários avançados que desejam reutilizar os resultados das análises.
 
 **Exemplo da aplicação:** métricas resumidas em cards.
 
 <img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1473" height="862" alt="image" src="https://github.com/user-attachments/assets/4bc54c44-f7db-489b-aa98-90b9a1025b3b" />
 
 ---
 
@@ -688,14 +692,16 @@ Os modelos são exibidos de forma organizada e sem excesso de informações téc
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-A quantidade de métricas e gráficos pode gerar sobrecarga visual em alguns momentos.
+Embora exista grande quantidade de métricas e gráficos, os insights são organizados em cards e seções bem definidas, mantendo hierarquia visual clara e facilitando a leitura das informações.
 
 **Boa prática sugerida:**  
-Organizar métricas em seções recolhíveis ou tabs.
+Organizar métricas em seções recolhíveis ou tabs para reduzir sobrecarga visual em análises mais extensas.
 
 **Exemplo da aplicação:** múltiplos cards e gráficos simultâneos.
 
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1473" height="862" alt="image" src="https://github.com/user-attachments/assets/4bc54c44-f7db-489b-aa98-90b9a1025b3b" />
 
 ---
 
@@ -886,7 +892,7 @@ Adicionar descrições resumidas ou botão de ajuda para cada modelo.
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Os resultados são apresentados visualmente, mas faltam orientações explicando o significado detalhado das métricas e gráficos.
+Os resultados são apresentados visualmente, mas faltam orientações explicando o significado detalhado das métricas e gráficos. Ainda assim, os resumos automáticos das mudanças funcionam como ajuda contextual, auxiliando o usuário na interpretação dos resultados apresentados.
 
 **Boa prática sugerida:**  
 Adicionar tooltips ou seção explicativa sobre indicadores e métricas.
@@ -894,6 +900,7 @@ Adicionar tooltips ou seção explicativa sobre indicadores e métricas.
 **Exemplo da aplicação:** ausência de ajuda contextual nos gráficos e resultados.
 
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1473" height="862" alt="image" src="https://github.com/user-attachments/assets/4bc54c44-f7db-489b-aa98-90b9a1025b3b" />
 
 ---
 

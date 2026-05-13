@@ -1,3 +1,5 @@
+# Heurística 1 — Visibilidade do Status do Sistema
+
 | Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
 |---|---|---|---|---|---|
 | **Home** | Destacou visibilidade da navegação ativa e informações dos cards | Ênfase na organização visual e clareza da dashboard | Apontou ausência de atualização automática dos dados | Destacou hierarquia visual das informações | Foco na clareza das funcionalidades e projetos recentes |
@@ -6,3 +8,14 @@
 | **Comparação Temporal** | Destacou gráficos, métricas e feedback visual completo | Ênfase na clareza dos percentuais e indicadores | Identificou falta de etapas visíveis do processamento | Destacou eficiência visual dos gráficos e métricas | Foco nos indicadores numéricos e gráficos comparativos |
 | **Histórico** | Destacou miniaturas, datas e badges dos modelos | Identificou ausência de loading no carregamento | Ênfase na clareza das análises anteriores | Destacou facilidade de visualização das análises | Apontou ausência de filtros, ordenação e status |
 | **Sobre** | Identificou ausência de indicador de navegação interna | Considerou a tela totalmente atendida | Destacou dificuldade de orientação em rolagem longa | Considerou a navegação organizada e consistente | Destacou organização clara do conteúdo |
+
+# Heurística 2 — Correspondência entre o Sistema e o Mundo Real
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Destacou uso de linguagem familiar ao contexto ambiental e dashboards intuitivos | Ênfase na organização semelhante a plataformas de monitoramento conhecidas | Apontou excesso de termos técnicos em alguns cards da dashboard | Destacou clareza visual das informações principais | Considerou a navegação próxima de sistemas administrativos reais |
+| **Upload de Imagem** | Considerou o drag and drop intuitivo e compatível com padrões conhecidos | Destacou familiaridade da área de upload com serviços em nuvem | Observou ausência de exemplos de formatos aceitos pelo sistema | Destacou simplicidade das instruções apresentadas | Apontou falta de mensagens mais humanas durante envio do arquivo |
+| **Seleção de Modelo** | Identificou dificuldade de entendimento dos nomes técnicos dos modelos | Sugeriu descrições simplificadas para usuários iniciantes | Destacou ausência de explicação prática sobre diferenças entre modelos | Considerou os nomes técnicos adequados para público especializado | Apontou necessidade de exemplos reais de aplicação dos modelos |
+| **Comparação Temporal** | Destacou clareza de métricas como expansão urbana e desmatamento | Ênfase na proximidade com relatórios ambientais reais | Considerou os gráficos intuitivos e próximos de análises profissionais | Apontou excesso de dados simultâneos em algumas visualizações | Destacou boa associação visual entre crescimento e redução das áreas |
+| **Histórico** | Considerou a organização cronológica natural e familiar | Destacou semelhança com históricos de plataformas de arquivos | Observou ausência de categorias ou agrupamentos mais intuitivos | Considerou fácil localizar análises anteriores | Destacou clareza dos cards e informações resumidas |
+| **Sobre** | Destacou linguagem acessível nas descrições institucionais | Considerou os tópicos organizados de forma compreensível | Observou excesso de termos técnicos em partes da explicação | Destacou boa divisão entre propósito e funcionalidades | Considerou a comunicação clara para usuários não técnicos |

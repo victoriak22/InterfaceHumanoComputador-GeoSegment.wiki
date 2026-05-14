@@ -19,3 +19,14 @@
 | **Comparação Temporal** | Destacou clareza de métricas como expansão urbana e desmatamento | Ênfase na proximidade com relatórios ambientais reais | Considerou os gráficos intuitivos e próximos de análises profissionais | Apontou excesso de dados simultâneos em algumas visualizações | Destacou boa associação visual entre crescimento e redução das áreas |
 | **Histórico** | Considerou a organização cronológica natural e familiar | Destacou semelhança com históricos de plataformas de arquivos | Observou ausência de categorias ou agrupamentos mais intuitivos | Considerou fácil localizar análises anteriores | Destacou clareza dos cards e informações resumidas |
 | **Sobre** | Destacou linguagem acessível nas descrições institucionais | Considerou os tópicos organizados de forma compreensível | Observou excesso de termos técnicos em partes da explicação | Destacou boa divisão entre propósito e funcionalidades | Considerou a comunicação clara para usuários não técnicos |
+
+# Heurística 3 — Controle e Liberdade do Usuário
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Destacou liberdade de navegação pelo menu lateral fixo | Ênfase na troca rápida entre funcionalidades | Apontou ausência de atalhos para análises recentes | Destacou flexibilidade da dashboard sem fluxo rígido | Considerou positiva a navegação não sequencial |
+| **Upload de Imagem** | Identificou ausência de botão para cancelar upload | Observou falta de interrupção clara do processamento | Considerou importante opção de remover imagem selecionada | Destacou facilidade para reenviar arquivos | Apontou ausência de opções para reiniciar upload |
+| **Seleção de Modelo** | Destacou liberdade para alterar modelos antes do processamento | Ênfase na troca dinâmica entre modelos | Considerou positiva a mudança sem reiniciar fluxo | Apontou ausência de confirmação ao substituir análises | Destacou controle total antes do processamento |
+| **Comparação Temporal** | Identificou ausência de botão para nova comparação | Observou falta de retorno rápido às configurações anteriores | Destacou ausência de histórico de comparações | Considerou a navegação livre após análise concluída | Apontou falta de botão “Nova Análise” |
+| **Histórico** | Considerou o histórico livremente navegável | Ênfase na liberdade de acesso entre registros | Observou ausência de ações rápidas como excluir/restaurar | Apontou ausência de recuperação de análises removidas | Destacou falta de gerenciamento avançado das análises |
+| **Sobre** | Destacou possibilidade de sair da página facilmente | Considerou a navegação livre durante leitura | Ênfase na navegação persistente sem bloqueios | Destacou alternância rápida entre telas | Considerou positiva a liberdade de navegação pelo menu lateral |

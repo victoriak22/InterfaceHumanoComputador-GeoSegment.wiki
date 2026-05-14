@@ -810,3 +810,99 @@ Como não existem ações críticas, a chance de erros de interação é muito b
 **Exemplo da aplicação:** tela apenas para leitura de conteúdo.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+# Heurística 10: Ajuda e Documentação
+
+> **Definição:** O sistema deve oferecer ajuda acessível e documentação quando necessário.
+>
+> **Verificação:** Existem informações de suporte e orientação disponíveis?
+
+---
+
+## Tela: Home
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+A tela inicial é simples, mas faltam explicações rápidas para novos usuários entenderem todas as funcionalidades disponíveis.
+
+**Boa prática sugerida:**  
+Adicionar seção “Primeiros passos” ou tutorial rápido.
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+O sistema orienta corretamente quais formatos podem ser enviados e como realizar upload das imagens.
+
+**Exemplo da aplicação:** instruções visíveis na tela de envio.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Usuários iniciantes podem não entender facilmente a diferença entre os modelos disponíveis.
+
+**Boa prática sugerida:**  
+Adicionar explicações simples sobre finalidade de cada modelo.
+
+**Exemplo da aplicação:** ausência de documentação contextual.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Apesar dos resumos automáticos ajudarem na interpretação, faltam explicações completas sobre gráficos e indicadores técnicos.
+
+**Boa prática sugerida:**  
+Adicionar ajuda contextual e exemplos explicativos.
+
+**Exemplo da aplicação:** ausência de explicação detalhada das métricas.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O histórico é intuitivo, porém não possui documentação explicando busca, filtros ou recuperação de análises.
+
+**Boa prática sugerida:**  
+Adicionar orientações rápidas sobre funcionamento da tela.
+
+**Exemplo da aplicação:** ausência de ajuda contextual.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página reúne informações importantes sobre objetivos e funcionamento do sistema, servindo como documentação básica.
+
+**Exemplo da aplicação:** descrição organizada das funcionalidades.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

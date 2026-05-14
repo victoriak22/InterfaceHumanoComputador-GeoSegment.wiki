@@ -1,6 +1,8 @@
 # Heurística 1 — Visibilidade do Status do Sistema
 
 > **Definição:** O sistema deve sempre manter os usuários informados sobre o que está acontecendo, através de feedback apropriado em um tempo razoável.
+>
+> **Verificação:** Os usuários são mantidos informados sobre o progresso do sistema com apropriado feedback em um tempo razoável?
 
 ---
 
@@ -188,7 +190,8 @@ A página apresenta informações institucionais utilizando linguagem clara e ac
 # Heurística 3: Controle e Liberdade do Usuário
 
 > **Definição:** Os usuários devem ter liberdade para desfazer ações, cancelar operações e navegar sem dificuldades.
-
+>
+> **Verificação:** O sistema oferece formas claras de retornar, cancelar ou corrigir ações?
 ---
 
 ## Tela: Home
@@ -244,9 +247,6 @@ Adicionar botão “Refazer Comparação” ou “Editar Análise”.
 <img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
 <img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
-<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
-<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
-
 ---
 
 ## Tela: Histórico
@@ -272,3 +272,6 @@ A navegação permanece acessível durante toda a leitura, permitindo saída ime
 **Exemplo da aplicação:** menu lateral fixo durante navegação.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+

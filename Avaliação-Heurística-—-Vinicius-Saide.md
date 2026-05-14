@@ -55,6 +55,9 @@ Os resultados processados são apresentados com indicadores numéricos e gráfic
 
 <img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---
 
@@ -80,5 +83,94 @@ Adicionar filtros, ordenação e badges de status para facilitar o acompanhament
 A página mantém consistência visual e apresenta informações organizadas de maneira compreensível para o usuário.
 
 **Exemplo da aplicação:** divisão do conteúdo em blocos temáticos bem definidos.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 2: Correspondência entre o Sistema e o Mundo Real
+
+> **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os elementos visuais e os termos utilizados mantêm proximidade com sistemas administrativos e plataformas de monitoramento ambiental.
+
+**Exemplo da aplicação:** utilização de cards e navegação lateral familiar ao usuário.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora o fluxo seja intuitivo, faltam mensagens mais próximas da linguagem cotidiana do usuário durante o envio e processamento da imagem.
+
+**Boa prática sugerida:**  
+Adicionar mensagens mais descritivas como “Sua imagem está sendo enviada”.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os nomes dos modelos não deixam claro em quais cenários cada opção deve ser utilizada.
+
+**Boa prática sugerida:**  
+Adicionar exemplos reais de aplicação e recomendações de uso.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os indicadores apresentados seguem lógica semelhante a relatórios ambientais reais, facilitando interpretação dos resultados.
+
+**Exemplo da aplicação:** utilização de métricas de crescimento e redução de áreas.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+A disposição das análises em ordem cronológica mantém coerência com padrões encontrados em sistemas de gerenciamento de arquivos.
+
+**Exemplo da aplicação:** cards com miniaturas, datas e informações resumidas.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+O conteúdo institucional apresenta linguagem relativamente acessível, permitindo compreensão geral sobre o objetivo da aplicação.
+
+**Exemplo da aplicação:** descrição organizada das funcionalidades e tecnologias.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

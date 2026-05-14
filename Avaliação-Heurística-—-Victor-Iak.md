@@ -277,13 +277,12 @@ A divisão do conteúdo em tópicos facilita a compreensão das funcionalidades 
 
 ## Tela: Home
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-Embora a navegação seja simples, não há atalhos rápidos para retornar diretamente às últimas análises realizadas.
+A estrutura da dashboard facilita mudança rápida entre funcionalidades sem obrigar o usuário a seguir fluxos rígidos.
 
-**Boa prática sugerida:**  
-Adicionar acesso rápido às atividades recentes diretamente na dashboard.
+**Exemplo da aplicação:** acesso direto às principais funcionalidades pelo menu lateral.
 
 <img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
 
@@ -291,13 +290,12 @@ Adicionar acesso rápido às atividades recentes diretamente na dashboard.
 
 ## Tela: Upload de Imagem
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-O sistema não oferece mecanismo de desfazer após seleção incorreta da imagem ou interrupção clara do processamento.
+O usuário pode selecionar outro arquivo facilmente caso escolha uma imagem incorreta, mantendo flexibilidade durante o processo.
 
-**Boa prática sugerida:**  
-Adicionar botão para remover imagem selecionada antes do envio final.
+**Exemplo da aplicação:** possibilidade de reenviar arquivos rapidamente.
 
 <img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
 
@@ -305,12 +303,13 @@ Adicionar botão para remover imagem selecionada antes do envio final.
 
 ## Tela: Seleção de Modelo
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-A alteração entre modelos ocorre de forma livre e sem necessidade de reiniciar o processo de seleção.
+Apesar da liberdade de troca entre modelos, o sistema não informa claramente se alterações posteriores afetam resultados já processados.
 
-**Exemplo da aplicação:** seleção dinâmica entre diferentes modelos disponíveis.
+**Boa prática sugerida:**  
+Adicionar confirmação antes de substituir análises já executadas.
 
 <img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
 
@@ -318,13 +317,12 @@ A alteração entre modelos ocorre de forma livre e sem necessidade de reiniciar
 
 ## Tela: Comparação Temporal
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-Não existem controles claros para retornar aos parâmetros anteriores utilizados na comparação.
+Os resultados podem ser revisados visualmente sem bloquear a navegação para outras seções do sistema.
 
-**Boa prática sugerida:**  
-Adicionar histórico de comparações recentes ou botão “Voltar para configuração”.
+**Exemplo da aplicação:** liberdade para acessar outras telas durante análise concluída.
 
 <img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
@@ -337,10 +335,10 @@ Adicionar histórico de comparações recentes ou botão “Voltar para configur
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Apesar da navegação livre entre registros, não existem ações rápidas para excluir, restaurar ou reorganizar análises.
+Não existem ações explícitas para desfazer exclusões ou recuperar análises removidas.
 
 **Boa prática sugerida:**  
-Adicionar ações contextuais nos cards do histórico.
+Adicionar mecanismo de restauração ou lixeira temporária.
 
 <img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
 
@@ -351,8 +349,8 @@ Adicionar ações contextuais nos cards do histórico.
 **Status:** Atendida
 
 **Justificativa:**  
-O usuário pode interromper a leitura e navegar para outras páginas sem restrições.
+A navegação permanece livre e sem bloqueios durante leitura das informações institucionais.
 
-**Exemplo da aplicação:** navegação lateral persistente.
+**Exemplo da aplicação:** possibilidade de alternar rapidamente entre telas.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

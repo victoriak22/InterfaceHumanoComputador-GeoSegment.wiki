@@ -143,6 +143,8 @@ Os gráficos e indicadores seguem padrões próximos de relatórios ambientais p
 **Exemplo da aplicação:** utilização de indicadores percentuais e comparação temporal entre períodos.
 
 <img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+
 
 ---
 

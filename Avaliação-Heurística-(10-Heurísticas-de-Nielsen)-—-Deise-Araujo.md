@@ -74,3 +74,14 @@
 | **Comparação Temporal** | Destacou exportação rápida dos resultados | Considerou gráficos fáceis de interpretar rapidamente | Destacou organização visual eficiente | Considerou exportação útil para usuários avançados | Destacou agilidade na geração de relatórios |
 | **Histórico** | Observou ausência de filtros e pesquisa | Destacou dificuldade para localizar análises antigas | Considerou necessário adicionar busca rápida | Observou baixa eficiência em históricos grandes | Destacou demora para encontrar análises específicas |
 | **Sobre** | Considerou leitura rápida e objetiva | Destacou organização clara do conteúdo | Considerou fácil localizar informações | Observou divisão eficiente em tópicos | Destacou simplicidade da navegação textual |
+
+# Heurística 7 — Flexibilidade e Eficiência de Uso
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Destacou acesso rápido pelo menu lateral | Considerou navegação simples e eficiente | Destacou rapidez para acessar funções principais | Considerou úteis os atalhos laterais | Destacou facilidade de navegação contínua |
+| **Upload de Imagem** | Destacou eficiência do drag and drop | Considerou envio rápido e intuitivo | Destacou simplicidade no upload de arquivos | Considerou processo prático para envio de imagens | Destacou redução de etapas no upload |
+| **Seleção de Modelo** | Considerou troca rápida entre modelos | Observou falta de explicações rápidas para iniciantes | Destacou facilidade para testar diferentes modelos | Considerou eficiente alternar entre opções | Observou dificuldade para iniciantes escolherem rapidamente |
+| **Comparação Temporal** | Destacou exportação rápida dos resultados | Considerou gráficos fáceis de interpretar rapidamente | Destacou organização visual eficiente | Considerou exportação útil para usuários avançados | Destacou agilidade na geração de relatórios |
+| **Histórico** | Observou ausência de filtros e pesquisa | Destacou dificuldade para localizar análises antigas | Considerou necessário adicionar busca rápida | Observou baixa eficiência em históricos grandes | Destacou demora para encontrar análises específicas |
+| **Sobre** | Considerou leitura rápida e objetiva | Destacou organização clara do conteúdo | Considerou fácil localizar informações | Observou divisão eficiente em tópicos | Destacou simplicidade da navegação textual |

@@ -449,3 +449,93 @@ A tela não apresenta ações críticas e serve apenas como apoio informativo ao
 **Exemplo da aplicação:** conteúdo apenas explicativo.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 6: Reconhecimento em vez de Memorização
+
+> **Definição:** O sistema deve minimizar a necessidade de memorização, deixando opções e informações visíveis.
+>
+> **Verificação:** Os usuários conseguem reconhecer ações e informações facilmente?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A organização da tela facilita encontrar funcionalidades rapidamente sem precisar decorar caminhos.
+
+**Exemplo da aplicação:** menu lateral sempre disponível.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os elementos visuais ajudam o usuário a entender rapidamente como enviar arquivos.
+
+**Exemplo da aplicação:** área destacada com ícones conhecidos de upload.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os nomes técnicos dificultam reconhecimento imediato da utilidade de cada modelo.
+
+**Boa prática sugerida:**  
+Adicionar descrições curtas explicando função e melhor uso de cada modelo.
+
+**Exemplo da aplicação:** modelos apresentados apenas pelo nome técnico.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os resultados utilizam gráficos e indicadores visuais que facilitam compreensão sem exigir memorização de valores.
+
+**Exemplo da aplicação:** indicadores coloridos e resumos textuais.
+
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+As análises ficam registradas visualmente, permitindo reconhecer projetos anteriores rapidamente.
+
+**Exemplo da aplicação:** cards com imagens, datas e nomes visíveis.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+O conteúdo está dividido em seções claras, facilitando localizar informações sem necessidade de lembrar onde estavam.
+
+**Exemplo da aplicação:** separação visual em tópicos organizados.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

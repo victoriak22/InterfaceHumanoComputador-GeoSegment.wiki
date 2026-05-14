@@ -9,8 +9,8 @@ Após envio das imagens, o sistema não apresenta confirmação visual clara de 
 
 ### Grau de severidade:
 - ( ) Sem importância - 0  
-- ( ) Cosmético - 1  
-- (X) Simples - 2  
+- (X) Cosmético - 1  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -28,8 +28,8 @@ Alguns termos técnicos dificultam entendimento para usuários comuns sem experi
 ### Grau de severidade:
 - ( ) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
-- ( ) Grave - 3  
+- ( ) Simples - 2  
+- (X) Grave - 3  
 - ( ) Catastrófico - 4  
 
 ---
@@ -44,8 +44,8 @@ Não existe botão rápido para iniciar nova análise após visualização dos r
 
 ### Grau de severidade:
 - ( ) Sem importância - 0  
-- ( ) Cosmético - 1  
-- (X) Simples - 2  
+- (X) Cosmético - 1  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -60,8 +60,8 @@ O projeto de elementos como objetos e ações tem o mesmo significado ou efeito 
 Existem pequenas diferenças visuais entre componentes de algumas telas.
 
 ### Grau de severidade:
-- ( ) Sem importância - 0  
-- (X) Cosmético - 1  
+- (X) Sem importância - 0  
+- ( ) Cosmético - 1  
 - ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
@@ -129,8 +129,8 @@ Algumas telas apresentam excesso de informações simultaneamente.
 
 ### Grau de severidade:
 - ( ) Sem importância - 0  
-- ( ) Cosmético - 1  
-- (X) Simples - 2  
+- (X) Cosmético - 1  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -146,8 +146,8 @@ As mensagens de erro não seguem padrão visual integrado ao restante do sistema
 
 ### Grau de severidade:
 - ( ) Sem importância - 0  
-- ( ) Cosmético - 1  
-- (X) Simples - 2  
+- (X) Cosmético - 1  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -164,6 +164,6 @@ O sistema não oferece ajuda contextual para novos usuários durante primeiras u
 ### Grau de severidade:
 - ( ) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
-- ( ) Grave - 3  
+- ( ) Simples - 2  
+- (X) Grave - 3  
 - ( ) Catastrófico - 4  

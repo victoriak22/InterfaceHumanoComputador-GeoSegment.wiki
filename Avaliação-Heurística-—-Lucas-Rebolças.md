@@ -276,10 +276,11 @@ O usuário pode interromper a leitura e navegar para outras páginas sem restri�
 
 ---
 
-# Heurística 4: Consistência e Padronização
+# Heurística 4 — Consistência e Padronização
 
 > **Definição:** Os usuários não devem precisar adivinhar se diferentes palavras, situações ou ações significam a mesma coisa.
-
+>
+> **Verificação:** O sistema mantém padrões visuais e funcionais consistentes?
 ---
 
 ## Tela: Home

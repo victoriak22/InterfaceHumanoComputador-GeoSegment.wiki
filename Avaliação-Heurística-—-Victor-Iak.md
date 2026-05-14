@@ -419,6 +419,7 @@ O sistema inicia processamento diretamente, sem perguntar ao usuário se deseja 
 **Boa prática sugerida:**  
 Adicionar janela de confirmação antes de iniciar análises mais pesadas.
 
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
 <img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---

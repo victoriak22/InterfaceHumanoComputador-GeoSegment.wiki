@@ -900,8 +900,11 @@ Adicionar tooltips ou seção explicativa sobre indicadores e métricas.
 
 **Exemplo da aplicação:** ausência de ajuda contextual nos gráficos e resultados.
 
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
-<img width="1473" height="862" alt="image" src="https://github.com/user-attachments/assets/4bc54c44-f7db-489b-aa98-90b9a1025b3b" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---
 

@@ -626,3 +626,96 @@ A divisão clara do conteúdo facilita encontrar rapidamente informações espec
 **Exemplo da aplicação:** tópicos organizados visualmente.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 8: Estética e Design Minimalista
+
+> **Definição:** Interfaces não devem conter informações irrelevantes ou excessivas.
+>
+> **Verificação:** O design apresenta apenas elementos necessários?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela mantém aparência limpa e organizada, facilitando navegação rápida.
+
+**Exemplo da aplicação:** poucos elementos visuais ao mesmo tempo.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página possui foco claro no envio de imagens, sem distrações visuais.
+
+**Exemplo da aplicação:** destaque principal para área de upload.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os modelos ficam distribuídos de maneira equilibrada e organizada na tela.
+
+**Exemplo da aplicação:** espaçamento uniforme entre cards.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O grande número de informações pode gerar sensação de tela carregada em análises mais extensas.
+
+**Boa prática sugerida:**  
+Dividir resultados em etapas menores ou abas.
+
+**Exemplo da aplicação:** muitos gráficos e métricas apresentados juntos.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os registros históricos seguem padrão visual simples e fácil de compreender.
+
+**Exemplo da aplicação:** grid organizado e sem excesso de elementos.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+O conteúdo é apresentado em blocos objetivos, evitando excesso de texto em uma única área.
+
+**Exemplo da aplicação:** separação clara das informações.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

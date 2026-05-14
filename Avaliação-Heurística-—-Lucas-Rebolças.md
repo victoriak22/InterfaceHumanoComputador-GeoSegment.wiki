@@ -546,3 +546,91 @@ Embora o conteúdo esteja separado em tópicos, algumas informações técnicas 
 Simplificar parte das descrições técnicas.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 7: Flexibilidade e Eficiência de Uso
+
+> **Definição:** O sistema deve permitir eficiência tanto para usuários iniciantes quanto experientes.
+>
+> **Verificação:** O sistema oferece formas rápidas e flexíveis de interação?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A organização simples da página inicial permite acesso rápido às principais funções sem exigir muitos cliques.
+
+**Exemplo da aplicação:** menu lateral sempre disponível.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+O envio de arquivos ocorre de maneira rápida através do arrastar e soltar imagens diretamente na área indicada.
+
+**Exemplo da aplicação:** upload simplificado por drag and drop.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Usuários iniciantes podem demorar para escolher um modelo por falta de explicações rápidas sobre cada opção.
+
+**Boa prática sugerida:**  
+Adicionar pequenas descrições explicando quando usar cada modelo.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os resultados resumidos em gráficos e cards permitem interpretação rápida sem necessidade de análise detalhada.
+
+**Exemplo da aplicação:** métricas organizadas visualmente.
+
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Não existem filtros ou pesquisa rápida para encontrar análises antigas de forma eficiente.
+
+**Boa prática sugerida:**  
+Adicionar campo de busca e ordenação por data.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página permite leitura rápida por apresentar conteúdo dividido em partes menores e organizadas.
+
+**Exemplo da aplicação:** textos separados em blocos objetivos.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

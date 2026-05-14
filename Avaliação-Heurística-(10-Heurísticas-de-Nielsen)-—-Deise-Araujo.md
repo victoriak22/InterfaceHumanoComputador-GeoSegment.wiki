@@ -86,3 +86,13 @@
 | **Histórico** | Considerou o grid limpo e organizado | Destacou simplicidade visual dos registros | Observou clareza das miniaturas e títulos | Considerou a navegação visual objetiva | Destacou facilidade para identificar análises |
 | **Sobre** | Destacou separação visual dos tópicos | Considerou leitura confortável e organizada | Observou boa divisão das informações | Destacou ausência de excesso textual contínuo | Considerou os conteúdos organizados em blocos claros |
 
+# Heurística 9 — Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Observou ausência de mensagens de erro no carregamento inicial | Destacou falta de feedback em falhas de conexão | Considerou necessário botão “Atualizar” ou “Tentar novamente” | Observou ausência de tratamento visual para erros | Destacou falta de orientações ao usuário em caso de falha |
+| **Upload de Imagem** | Destacou alerta para arquivos inválidos | Considerou positiva a validação de formatos | Observou uso inadequado de alertas do navegador | Destacou necessidade de mensagens integradas ao sistema | Considerou as mensagens pouco amigáveis visualmente |
+| **Seleção de Modelo** | Observou ausência de aviso ao avançar sem modelo | Destacou falta de mensagens explicativas | Considerou necessária validação visual mais clara | Observou ausência de feedback para usuários iniciantes | Destacou necessidade de mensagens orientativas |
+| **Comparação Temporal** | Destacou ausência de mensagens em falhas de processamento | Considerou insuficiente o feedback em caso de erro | Observou ausência de recuperação automática | Destacou falta de orientação em falhas dos gráficos | Considerou necessário explicar como repetir a análise |
+| **Histórico** | Observou ausência de feedback em histórico vazio | Considerou necessária mensagem para falha de carregamento | Destacou ausência de mensagens explicativas | Observou falta de tratamento visual de erros | Considerou necessário botão de atualização do histórico |
+| **Sobre** | Considerou a tela segura por ser apenas informativa | Destacou baixo risco de erros na página | Considerou a interação simples e sem falhas críticas | Observou ausência de ações complexas na tela | Destacou que a página possui apenas leitura de conteúdo |

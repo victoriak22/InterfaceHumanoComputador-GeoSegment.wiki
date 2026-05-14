@@ -83,3 +83,91 @@ Embora a página possua conteúdo organizado, a navegação longa pode dificulta
 Adicionar menu interno fixo ou indicador de seção ativa durante a rolagem.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 2: Correspondência entre o Sistema e o Mundo Real
+
+> **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.
+
+---
+
+## Tela: Home
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora a organização visual seja familiar, alguns termos utilizados podem não ser imediatamente compreendidos por usuários sem experiência em análise geoespacial.
+
+**Boa prática sugerida:**  
+Adicionar explicações rápidas ou glossário para termos mais específicos.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interação de upload segue convenções conhecidas em aplicações web modernas, facilitando a adaptação do usuário ao sistema.
+
+**Exemplo da aplicação:** área de drag and drop centralizada e intuitiva.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os nomes dos modelos são excessivamente técnicos e não explicam de forma prática qual resultado cada modelo entrega.
+
+**Boa prática sugerida:**  
+Apresentar exemplos de uso ou breve descrição funcional abaixo de cada modelo.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os gráficos e indicadores seguem padrões próximos de relatórios ambientais profissionais, tornando os resultados compreensíveis visualmente.
+
+**Exemplo da aplicação:** utilização de indicadores percentuais e comparação temporal entre períodos.
+
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora o histórico siga uma lógica cronológica familiar, a ausência de categorias ou filtros pode dificultar o entendimento em grandes volumes de análises.
+
+**Boa prática sugerida:**  
+Adicionar agrupamentos por data, projeto ou modelo utilizado.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Algumas descrições utilizam termos técnicos relacionados a inteligência artificial e sensoriamento remoto sem contextualização simplificada.
+
+**Boa prática sugerida:**  
+Adicionar explicações mais acessíveis para usuários sem conhecimento técnico.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

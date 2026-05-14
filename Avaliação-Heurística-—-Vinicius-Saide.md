@@ -361,3 +361,91 @@ A estrutura textual e visual mantém alinhamento com o restante das páginas da 
 **Exemplo da aplicação:** consistência de layout e menu lateral.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Avaliador 5 — Heurística 5: Prevenção de Erros
+
+> **Definição:** O sistema deve prevenir problemas antes que eles aconteçam.
+>
+> **Verificação:** Existem mecanismos para evitar erros do usuário?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os elementos estão bem distribuídos e evitam confusão na navegação inicial do usuário.
+
+**Exemplo da aplicação:** poucas opções visíveis ao mesmo tempo, reduzindo cliques errados.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Faltam orientações claras antes do envio da imagem, o que pode gerar dúvidas sobre formatos aceitos e limites permitidos.
+
+**Boa prática sugerida:**  
+Adicionar informações preventivas próximas da área de upload.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Usuários menos experientes podem selecionar modelos inadequados sem entender exatamente a diferença entre eles.
+
+**Boa prática sugerida:**  
+Exibir pequenas descrições explicando quando usar cada modelo.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os resultados são organizados de forma clara, reduzindo interpretações incorretas após o processamento.
+
+**Exemplo da aplicação:** indicadores visuais separados e fáceis de entender.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+As análises ficam organizadas em cards separados, diminuindo chance de abrir registros errados.
+
+**Exemplo da aplicação:** histórico visual dividido por projeto e data.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela não apresenta ações críticas e serve apenas como apoio informativo ao usuário.
+
+**Exemplo da aplicação:** conteúdo apenas explicativo.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

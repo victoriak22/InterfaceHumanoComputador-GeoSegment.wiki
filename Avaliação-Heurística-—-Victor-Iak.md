@@ -535,3 +535,94 @@ A organização em blocos facilita leitura e localização das informações imp
 **Exemplo da aplicação:** divisão do conteúdo em tópicos separados.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 7: Flexibilidade e Eficiência de Uso
+
+> **Definição:** O sistema deve permitir eficiência tanto para usuários iniciantes quanto experientes.
+>
+> **Verificação:** O sistema oferece formas rápidas e flexíveis de interação?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os atalhos do menu lateral tornam a navegação mais rápida e prática para usuários frequentes.
+
+**Exemplo da aplicação:** acesso direto às funcionalidades principais.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+O upload simplificado permite que usuários enviem imagens rapidamente sem etapas complexas.
+
+**Exemplo da aplicação:** envio rápido por arrastar arquivos.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+A troca instantânea entre modelos facilita experimentação e comparação de resultados.
+
+**Exemplo da aplicação:** alteração rápida entre opções disponíveis.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+As opções de exportação tornam o sistema mais eficiente para usuários que desejam reutilizar dados em outros programas.
+
+**Exemplo da aplicação:** exportação rápida em vários formatos.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O usuário precisa percorrer manualmente os registros, o que reduz eficiência em históricos maiores.
+
+**Boa prática sugerida:**  
+Adicionar filtros e pesquisa automática.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A divisão clara do conteúdo facilita encontrar rapidamente informações específicas.
+
+**Exemplo da aplicação:** tópicos organizados visualmente.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

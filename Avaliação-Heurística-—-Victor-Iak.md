@@ -804,3 +804,97 @@ A página não possui ações críticas, reduzindo possibilidade de erros durant
 **Exemplo da aplicação:** conteúdo apenas informativo.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 10: Ajuda e Documentação
+
+> **Definição:** O sistema deve oferecer ajuda acessível e documentação quando necessário.
+>
+> **Verificação:** Existem informações de suporte e orientação disponíveis?
+
+---
+
+## Tela: Home
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+A página inicial não possui materiais rápidos de apoio para usuários que estão utilizando o sistema pela primeira vez.
+
+**Boa prática sugerida:**  
+Adicionar dicas rápidas ou tutorial interativo.
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interface orienta corretamente o usuário sobre como realizar envio de imagens.
+
+**Exemplo da aplicação:** instruções claras sobre upload e formatos aceitos.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os modelos são exibidos sem documentação simplificada, dificultando entendimento para usuários leigos.
+
+**Boa prática sugerida:**  
+Adicionar explicações resumidas e exemplos práticos.
+
+**Exemplo da aplicação:** ausência de ajuda nos cards dos modelos.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os gráficos apresentam muitas informações, mas faltam orientações explicando interpretação dos dados.
+
+**Boa prática sugerida:**  
+Adicionar ícones de ajuda próximos às métricas.
+
+**Exemplo da aplicação:** ausência de tooltips informativos.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Não existem instruções explicando como localizar análises antigas ou utilizar possíveis filtros futuros.
+
+**Boa prática sugerida:**  
+Adicionar seção de ajuda contextual no histórico.
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela apresenta informações institucionais e explicações gerais sobre o funcionamento da plataforma.
+
+**Exemplo da aplicação:** documentação básica disponível na página.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

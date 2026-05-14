@@ -358,3 +358,92 @@ A página mantém consistência de tipografia, espaçamento e navegação em rel
 **Exemplo da aplicação:** alinhamento visual semelhante às outras seções.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 5: Prevenção de Erros
+
+> **Definição:** O sistema deve prevenir problemas antes que eles aconteçam.
+>
+> **Verificação:** Existem mecanismos para evitar erros do usuário?
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+As funcionalidades estão separadas de maneira organizada, ajudando o usuário a encontrar rapidamente o que precisa.
+
+**Exemplo da aplicação:** menu lateral simples e objetivo.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema valida arquivos inválidos, mas não impede o usuário de tentar enviar imagens muito pesadas antes do carregamento.
+
+**Boa prática sugerida:**  
+Adicionar bloqueio automático para arquivos acima do limite permitido.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+<img width="1419" height="726" alt="image" src="https://github.com/user-attachments/assets/beb3ad3e-37fd-414c-87b4-f87c4a667c38" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interface deixa claro qual modelo está ativo, reduzindo risco de seleção incorreta.
+
+**Exemplo da aplicação:** destaque visual aplicado no card selecionado.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema inicia processamento diretamente, sem perguntar ao usuário se deseja realmente continuar.
+
+**Boa prática sugerida:**  
+Adicionar janela de confirmação antes de iniciar análises mais pesadas.
+
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Não existem confirmações visíveis para possíveis ações de exclusão ou alteração de registros históricos.
+
+**Boa prática sugerida:**  
+Adicionar confirmação antes de remover análises do histórico.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+Por ser uma tela apenas informativa, existem poucas chances de o usuário cometer erros.
+
+**Exemplo da aplicação:** ausência de ações críticas na página.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

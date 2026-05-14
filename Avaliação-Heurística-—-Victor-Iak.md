@@ -719,3 +719,88 @@ O conteúdo é apresentado em blocos objetivos, evitando excesso de texto em uma
 **Exemplo da aplicação:** separação clara das informações.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 9: Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
+
+> **Definição:** As mensagens de erro devem ser claras e indicar soluções.
+>
+> **Verificação:** O sistema auxilia o usuário na recuperação de erros?
+
+---
+
+## Tela: Home
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+O sistema não oferece instruções caso a listagem inicial falhe ao carregar informações.
+
+**Boa prática sugerida:**  
+Adicionar botão “Atualizar” e mensagens mais amigáveis.
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O erro de arquivo inválido é exibido, porém o alerta padrão do navegador quebra a experiência visual do sistema.
+
+**Boa prática sugerida:**  
+Criar mensagens personalizadas integradas ao layout da aplicação.
+
+**Exemplo da aplicação:** alerta genérico do navegador.
+
+<img width="1409" height="717" alt="image" src="https://github.com/user-attachments/assets/7377105d-08f9-492c-97d2-7895c234369d" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+A ausência de mensagens explicativas pode confundir usuários iniciantes ao tentar avançar sem selecionar modelo.
+
+**Boa prática sugerida:**  
+Exibir aviso visual próximo aos modelos disponíveis.
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Não existem mensagens orientando recuperação caso aconteça falha na geração dos gráficos ou métricas.
+
+**Boa prática sugerida:**  
+Adicionar mensagens de recuperação e nova tentativa.
+
+---
+
+## Tela: Histórico
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+O histórico não apresenta feedback visual quando ocorre erro de carregamento dos registros.
+
+**Boa prática sugerida:**  
+Adicionar mensagens explicativas e carregamento automático.
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página não possui ações críticas, reduzindo possibilidade de erros durante navegação.
+
+**Exemplo da aplicação:** conteúdo apenas informativo.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

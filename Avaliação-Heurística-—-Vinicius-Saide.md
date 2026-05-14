@@ -724,3 +724,89 @@ Os conteúdos estão separados em seções menores, tornando leitura mais confor
 **Exemplo da aplicação:** tópicos organizados visualmente.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 9: Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
+
+> **Definição:** As mensagens de erro devem ser claras e indicar soluções.
+>
+> **Verificação:** O sistema auxilia o usuário na recuperação de erros?
+
+---
+
+## Tela: Home
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Caso ocorram problemas no carregamento da página inicial, o usuário não recebe orientações claras sobre o que fazer.
+
+**Boa prática sugerida:**  
+Adicionar mensagens simples indicando solução ou nova tentativa.
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema informa arquivos inválidos, porém a mensagem não segue o padrão visual da plataforma.
+
+**Boa prática sugerida:**  
+Utilizar mensagens integradas à interface em vez de alertas do navegador.
+
+**Exemplo da aplicação:** alerta ao enviar formato incompatível.
+
+<img width="1409" height="717" alt="image" src="https://github.com/user-attachments/assets/7377105d-08f9-492c-97d2-7895c234369d" />
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Usuários podem ficar sem entender o motivo de não conseguirem continuar caso nenhum modelo seja selecionado.
+
+**Boa prática sugerida:**  
+Adicionar mensagens explicativas e destaque visual obrigatório.
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Não existem orientações claras caso o processamento falhe ou demore excessivamente.
+
+**Boa prática sugerida:**  
+Mostrar mensagens explicando o erro e como tentar novamente.
+
+---
+
+## Tela: Histórico
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+O sistema não orienta o usuário caso o histórico esteja vazio ou indisponível.
+
+**Boa prática sugerida:**  
+Adicionar mensagens de histórico vazio e botão de atualização.
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+Como não existem ações críticas, a chance de erros de interação é muito baixa.
+
+**Exemplo da aplicação:** tela apenas para leitura de conteúdo.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

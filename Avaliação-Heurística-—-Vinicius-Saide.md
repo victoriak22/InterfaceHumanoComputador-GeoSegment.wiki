@@ -631,3 +631,96 @@ A leitura rápida dos conteúdos facilita entendimento sem exigir navegação co
 **Exemplo da aplicação:** conteúdo dividido em blocos simples.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 8: Estética e Design Minimalista
+
+> **Definição:** Interfaces não devem conter informações irrelevantes ou excessivas.
+>
+> **Verificação:** O design apresenta apenas elementos necessários?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela inicial apresenta apenas funções importantes, mantendo visual simples e agradável.
+
+**Exemplo da aplicação:** organização objetiva dos cards e menus.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interface de upload é direta e ajuda o usuário a entender rapidamente a ação necessária.
+
+**Exemplo da aplicação:** foco principal na área de envio de imagens.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os cards possuem organização limpa, facilitando leitura das opções sem poluição visual.
+
+**Exemplo da aplicação:** modelos apresentados de maneira organizada.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Apesar da boa organização, a quantidade de gráficos simultâneos pode dificultar foco nas informações principais.
+
+**Boa prática sugerida:**  
+Permitir ocultar gráficos menos importantes.
+
+**Exemplo da aplicação:** várias métricas e gráficos exibidos ao mesmo tempo.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+<img width="1348" height="868" alt="image" src="https://github.com/user-attachments/assets/306f20c0-e479-40a7-8e61-d50c07ca2496" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+A estrutura simples facilita identificação rápida das análises.
+
+**Exemplo da aplicação:** visual organizado em cards padronizados.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os conteúdos estão separados em seções menores, tornando leitura mais confortável.
+
+**Exemplo da aplicação:** tópicos organizados visualmente.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

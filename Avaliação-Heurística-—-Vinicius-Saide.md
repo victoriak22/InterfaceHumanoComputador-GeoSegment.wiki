@@ -194,9 +194,9 @@ O conteúdo institucional apresenta linguagem relativamente acessível, permitin
 **Status:** Atendida
 
 **Justificativa:**  
-A estrutura da dashboard facilita mudança rápida entre funcionalidades sem obrigar o usuário a seguir fluxos rígidos.
+A navegação lateral oferece liberdade para acessar diferentes funcionalidades rapidamente, sem necessidade de seguir fluxo sequencial obrigatório.
 
-**Exemplo da aplicação:** acesso direto às principais funcionalidades pelo menu lateral.
+**Exemplo da aplicação:** troca rápida entre páginas principais.
 
 <img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
 
@@ -204,12 +204,13 @@ A estrutura da dashboard facilita mudança rápida entre funcionalidades sem obr
 
 ## Tela: Upload de Imagem
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-O usuário pode selecionar outro arquivo facilmente caso escolha uma imagem incorreta, mantendo flexibilidade durante o processo.
+Não existem mensagens claras indicando possibilidade de cancelar ou reiniciar o envio durante o processamento.
 
-**Exemplo da aplicação:** possibilidade de reenviar arquivos rapidamente.
+**Boa prática sugerida:**  
+Adicionar opções de cancelar, reiniciar upload e limpar seleção atual.
 
 <img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
 
@@ -217,13 +218,12 @@ O usuário pode selecionar outro arquivo facilmente caso escolha uma imagem inco
 
 ## Tela: Seleção de Modelo
 
-**Status:** Parcialmente Atendida
+**Status:** Atendida
 
 **Justificativa:**  
-Apesar da liberdade de troca entre modelos, o sistema não informa claramente se alterações posteriores afetam resultados já processados.
+O usuário pode alterar livremente a escolha do modelo antes de iniciar o processamento, mantendo controle sobre a análise.
 
-**Boa prática sugerida:**  
-Adicionar confirmação antes de substituir análises já executadas.
+**Exemplo da aplicação:** troca dinâmica entre modelos sem restrições.
 
 <img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
 
@@ -231,12 +231,13 @@ Adicionar confirmação antes de substituir análises já executadas.
 
 ## Tela: Comparação Temporal
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Os resultados podem ser revisados visualmente sem bloquear a navegação para outras seções do sistema.
+A tela não oferece botão direto para retornar imediatamente ao fluxo inicial após análise concluída.
 
-**Exemplo da aplicação:** liberdade para acessar outras telas durante análise concluída.
+**Boa prática sugerida:**  
+Adicionar botão “Nova Análise” visível após os resultados.
 
 <img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
@@ -249,10 +250,10 @@ Os resultados podem ser revisados visualmente sem bloquear a navegação para ou
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Não existem ações explícitas para desfazer exclusões ou recuperar análises removidas.
+O histórico permite navegação entre registros, porém não oferece opções avançadas de gerenciamento das análises.
 
 **Boa prática sugerida:**  
-Adicionar mecanismo de restauração ou lixeira temporária.
+Adicionar edição, exclusão e organização personalizada das análises.
 
 <img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
 
@@ -263,8 +264,8 @@ Adicionar mecanismo de restauração ou lixeira temporária.
 **Status:** Atendida
 
 **Justificativa:**  
-A navegação permanece livre e sem bloqueios durante leitura das informações institucionais.
+O usuário pode sair da página ou acessar outras funcionalidades sem interrupções ou bloqueios.
 
-**Exemplo da aplicação:** possibilidade de alternar rapidamente entre telas.
+**Exemplo da aplicação:** menu lateral disponível durante toda navegação.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

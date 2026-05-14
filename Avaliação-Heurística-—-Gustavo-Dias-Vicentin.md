@@ -86,3 +86,93 @@ A estrutura da página organiza o conteúdo em seções bem definidas, permitind
 **Exemplo da aplicação:** separação clara entre propósito, funcionalidades e tecnologias utilizadas.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 2: Correspondência entre o Sistema e o Mundo Real
+
+> **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.
+>
+> **Verificação:** Os termos, ícones e fluxos utilizados são compreensíveis e próximos da realidade do usuário?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A dashboard utiliza elementos familiares encontrados em plataformas de monitoramento e análise de dados, facilitando a compreensão do usuário. Termos como “Projetos”, “Segmentações” e “Modelos” mantêm coerência com o domínio da aplicação.
+
+**Exemplo da aplicação:** organização em cards semelhantes a sistemas de monitoramento e análise.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A funcionalidade de arrastar e soltar arquivos segue um padrão amplamente utilizado em aplicações web modernas, tornando a interação intuitiva mesmo para usuários iniciantes.
+
+**Exemplo da aplicação:** área de upload semelhante a serviços de armazenamento em nuvem.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os modelos estão organizados de forma clara, porém os nomes técnicos utilizados podem dificultar o entendimento de usuários sem experiência em inteligência artificial.
+
+**Boa prática sugerida:**  
+Adicionar descrições simplificadas explicando a principal função de cada modelo.
+
+**Exemplo da aplicação:** utilização de nomes técnicos como “U-Net” e “DeepLabV3+”.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+As informações apresentadas seguem uma lógica próxima de relatórios ambientais e monitoramento territorial reais, utilizando métricas e indicadores compreensíveis.
+
+**Exemplo da aplicação:** indicadores de crescimento, redução e métricas percentuais.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+A organização cronológica das análises segue um padrão comum em plataformas de gerenciamento de arquivos e históricos de atividades.
+
+**Exemplo da aplicação:** cards contendo data, miniatura da imagem e modelo utilizado.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página apresenta informações institucionais utilizando linguagem clara e acessível, permitindo entendimento do propósito da plataforma mesmo para usuários não técnicos.
+
+**Exemplo da aplicação:** divisão do conteúdo em tópicos organizados.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

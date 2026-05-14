@@ -734,3 +734,85 @@ A divisão em tópicos reduz excesso textual contínuo e melhora leitura.
 **Exemplo da aplicação:** separação clara entre seções informativas.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 9: Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
+
+> **Definição:** As mensagens de erro devem ser claras e indicar soluções.
+>
+> **Verificação:** O sistema auxilia o usuário na recuperação de erros?
+
+---
+
+## Tela: Home
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+A tela inicial não mostra mensagens explicativas caso os dados não carreguem corretamente.
+
+**Boa prática sugerida:**  
+Adicionar feedback visual indicando falha de conexão ou carregamento.
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+O sistema informa ao usuário quando o arquivo enviado não é compatível, ajudando na identificação do problema.
+
+**Exemplo da aplicação:** alerta indicando formatos aceitos.
+
+<img width="1409" height="717" alt="image" src="https://github.com/user-attachments/assets/7377105d-08f9-492c-97d2-7895c234369d" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Faltam mensagens explicativas orientando o usuário caso nenhum modelo seja escolhido antes de continuar.
+
+**Boa prática sugerida:**  
+Exibir mensagem simples próxima ao botão de avanço.
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+O usuário não recebe orientações claras caso ocorra falha no processamento ou demora excessiva.
+
+**Boa prática sugerida:**  
+Adicionar mensagens indicando o que aconteceu e como resolver.
+
+---
+
+## Tela: Histórico
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Não há mensagens informando quando o histórico está vazio ou indisponível.
+
+**Boa prática sugerida:**  
+Adicionar aviso como “Nenhuma análise encontrada”.
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página é apenas informativa e praticamente não apresenta risco de erros de interação.
+
+**Exemplo da aplicação:** leitura simples de informações.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

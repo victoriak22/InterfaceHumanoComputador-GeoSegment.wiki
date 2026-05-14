@@ -93,6 +93,7 @@ Adicionar navegação interna com âncoras destacadas e indicador da seção ati
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
 
 ---
+
 # Heurística 2 — Correspondência entre o Sistema e o Mundo Real
 
 > **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.

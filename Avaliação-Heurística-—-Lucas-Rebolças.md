@@ -455,3 +455,93 @@ Como não existem ações críticas nesta tela, o risco de erro do usuário é b
 **Exemplo da aplicação:** página apenas para leitura de informações.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Avaliador 3 — Heurística 6: Reconhecimento em vez de Memorização
+
+> **Definição:** O sistema deve minimizar a necessidade de memorização, deixando opções e informações visíveis.
+>
+> **Verificação:** Os usuários conseguem reconhecer ações e informações facilmente?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os projetos recentes permanecem visíveis na tela inicial, facilitando o acesso rápido sem necessidade de lembrar informações anteriores.
+
+**Exemplo da aplicação:** cards com dados recentes exibidos logo na Home.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os botões e ícones utilizados seguem padrões conhecidos de outras plataformas, tornando o reconhecimento intuitivo.
+
+**Exemplo da aplicação:** uso de ícones de upload e área de arrastar arquivos.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Usuários iniciantes podem ter dificuldade em reconhecer rapidamente as diferenças entre os modelos disponíveis.
+
+**Boa prática sugerida:**  
+Adicionar exemplos simples mostrando quando utilizar cada modelo.
+
+**Exemplo da aplicação:** ausência de explicações visuais complementares.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os gráficos e legendas permitem compreender os resultados sem necessidade de memorizar números ou dados anteriores.
+
+**Exemplo da aplicação:** gráficos comparativos e indicadores visuais claros.
+
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+As análises anteriores ficam registradas visualmente, permitindo reconhecer projetos facilmente.
+
+**Exemplo da aplicação:** miniaturas e datas exibidas nos cards.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora o conteúdo esteja separado em tópicos, algumas informações técnicas podem dificultar reconhecimento imediato para usuários leigos.
+
+**Boa prática sugerida:**  
+Simplificar parte das descrições técnicas.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

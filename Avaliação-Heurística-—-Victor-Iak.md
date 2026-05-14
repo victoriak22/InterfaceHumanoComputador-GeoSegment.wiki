@@ -274,7 +274,7 @@ A navegação permanece livre e sem bloqueios durante leitura das informações 
 
 > **Definição:** Os usuários não devem precisar adivinhar se diferentes palavras, situações ou ações significam a mesma coisa.
 >
-> **Verificação:** O sistema mantém padrões visuais e funcionais consistentes? Os usuários não devem precisar adivinhar se diferentes palavras, situações ou ações significam a mesma coisa.
+> **Verificação:** O sistema mantém padrões visuais e funcionais consistentes? 
 
 ---
 

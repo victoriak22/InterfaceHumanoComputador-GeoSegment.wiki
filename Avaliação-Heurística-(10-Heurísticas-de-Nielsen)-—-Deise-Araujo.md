@@ -75,3 +75,14 @@
 | **Histórico** | Observou ausência de filtros e pesquisa | Destacou dificuldade para localizar análises antigas | Considerou necessário adicionar busca rápida | Observou baixa eficiência em históricos grandes | Destacou demora para encontrar análises específicas |
 | **Sobre** | Considerou leitura rápida e objetiva | Destacou organização clara do conteúdo | Considerou fácil localizar informações | Observou divisão eficiente em tópicos | Destacou simplicidade da navegação textual |
 
+# Heurística 8 — Estética e Design Minimalista
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Destacou organização limpa dos cards e menu | Considerou a tela visualmente objetiva | Destacou poucos elementos na interface | Considerou navegação simples e agradável | Destacou organização clara das funções principais |
+| **Upload de Imagem** | Considerou foco visual bem direcionado ao upload | Destacou ausência de distrações visuais | Observou interface simples e objetiva | Considerou destaque correto para envio de arquivos | Destacou clareza da ação principal da página |
+| **Seleção de Modelo** | Considerou os cards organizados e limpos | Observou excesso leve de termos técnicos | Destacou boa distribuição visual dos modelos | Considerou espaçamento equilibrado entre cards | Destacou organização simples das opções |
+| **Comparação Temporal** | Observou excesso de gráficos simultâneos | Destacou dificuldade causada por muitas métricas | Considerou a tela visualmente carregada em análises extensas | Observou excesso de informações em uma única visualização | Destacou necessidade de ocultar gráficos menos importantes |
+| **Histórico** | Considerou o grid limpo e organizado | Destacou simplicidade visual dos registros | Observou clareza das miniaturas e títulos | Considerou a navegação visual objetiva | Destacou facilidade para identificar análises |
+| **Sobre** | Destacou separação visual dos tópicos | Considerou leitura confortável e organizada | Observou boa divisão das informações | Destacou ausência de excesso textual contínuo | Considerou os conteúdos organizados em blocos claros |
+

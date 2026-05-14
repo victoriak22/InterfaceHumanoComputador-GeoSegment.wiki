@@ -273,3 +273,93 @@ O usuário pode interromper a leitura e navegar para outras páginas sem restri�
 **Exemplo da aplicação:** navegação lateral persistente.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Avaliador 3 — Heurística 4: Consistência e Padronização
+
+> **Definição:** Os usuários não devem precisar adivinhar se diferentes palavras, situações ou ações significam a mesma coisa.
+
+---
+
+## Tela: Home
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora exista consistência visual geral, alguns cards apresentam diferenças sutis de alinhamento e quantidade de informações.
+
+**Boa prática sugerida:**  
+Padronizar espaçamentos e quantidade de conteúdo exibido nos cards.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela segue o mesmo padrão visual e funcional das demais páginas, mantendo identidade consistente.
+
+**Exemplo da aplicação:** repetição de estilos visuais utilizados em toda plataforma.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os nomes técnicos dos modelos destoam da linguagem mais simples presente em outras partes do sistema.
+
+**Boa prática sugerida:**  
+Adicionar descrições mais amigáveis para equilibrar a comunicação visual e textual.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+A quantidade elevada de gráficos e indicadores simultâneos pode gerar sensação de excesso visual em comparação às demais telas.
+
+**Boa prática sugerida:**  
+Simplificar agrupamentos visuais ou dividir conteúdos em seções menores.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+A estrutura dos cards segue padrão semelhante ao utilizado na Home, mantendo coerência visual.
+
+**Exemplo da aplicação:** repetição de miniaturas, badges e estilo de navegação.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Algumas seções possuem espaçamentos diferentes do restante da plataforma, causando pequena quebra de padronização.
+
+**Boa prática sugerida:**  
+Uniformizar margens e alinhamentos entre blocos de conteúdo.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

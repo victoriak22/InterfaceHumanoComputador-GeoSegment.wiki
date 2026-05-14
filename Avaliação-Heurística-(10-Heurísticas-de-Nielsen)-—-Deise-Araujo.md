@@ -41,3 +41,14 @@
 | **Comparação Temporal** | Destacou uso consistente das cores e gráficos | Considerou os indicadores alinhados visualmente ao restante do sistema | Observou excesso de informações diferentes em uma única tela | Destacou coerência visual entre gráficos e cards | Considerou os elementos organizados de maneira clara e uniforme |
 | **Histórico** | Destacou semelhança visual com a Home | Considerou os cards padronizados e fáceis de reconhecer | Observou pouca diferenciação visual entre análises antigas e recentes | Destacou familiaridade da estrutura visual | Considerou a navegação consistente com o restante do sistema |
 | **Sobre** | Destacou manutenção da identidade visual da plataforma | Considerou os textos e menus alinhados ao restante das páginas | Observou que algumas seções possuem espaçamentos diferentes | Destacou consistência do menu lateral e tipografia | Considerou a leitura organizada e padronizada visualmente |
+
+# Heurística 5 — Prevenção de Erros
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Destacou organização clara do menu e das funções | Considerou a interface limpa e fácil de navegar | Observou que poucas opções reduzem erros de clique | Destacou separação organizada das funcionalidades | Considerou a tela simples e objetiva para evitar confusão |
+| **Upload de Imagem** | Identificou ausência de aviso sobre tamanho e formatos aceitos | Observou falta de mensagens preventivas antes do envio | Destacou ausência de explicações simples sobre arquivos permitidos | Apontou falta de bloqueio para arquivos muito pesados | Considerou insuficientes as orientações antes do upload |
+| **Seleção de Modelo** | Destacou clareza visual do modelo selecionado | Considerou que os nomes técnicos podem gerar escolhas erradas | Observou ausência de explicação simples dos modelos | Destacou destaque visual que evita seleção incorreta | Considerou que usuários iniciantes podem ficar confusos |
+| **Comparação Temporal** | Identificou ausência de confirmação antes da análise | Observou falta de aviso sobre tempo de processamento | Destacou ausência de confirmação antes de iniciar processamento | Considerou necessário confirmar análises pesadas | Destacou clareza dos resultados após processamento |
+| **Histórico** | Considerou os cards organizados e fáceis de entender | Destacou clareza visual entre registros históricos | Observou boa separação visual entre projetos | Apontou ausência de confirmação para exclusão de análises | Considerou o histórico organizado e de fácil navegação |
+| **Sobre** | Considerou a tela segura por ser apenas informativa | Destacou baixo risco de erros na navegação | Considerou a página apenas para leitura | Observou ausência de ações críticas na tela | Considerou o conteúdo apenas explicativo e sem riscos |

@@ -458,7 +458,7 @@ Como não existem ações críticas nesta tela, o risco de erro do usuário é b
 
 ---
 
-# Avaliador 3 — Heurística 6: Reconhecimento em vez de Memorização
+# Heurística 6: Reconhecimento em vez de Memorização
 
 > **Definição:** O sistema deve minimizar a necessidade de memorização, deixando opções e informações visíveis.
 >

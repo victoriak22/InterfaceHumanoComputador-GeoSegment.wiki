@@ -368,6 +368,8 @@ A página mantém alinhamento visual com as demais telas, preservando identidade
 # Heurística 5: Prevenção de Erros
 
 > **Definição:** O sistema deve prevenir problemas antes que eles aconteçam.
+>
+> **Verificação:** Existem mecanismos para evitar erros do usuário?
 
 ---
 

@@ -728,3 +728,86 @@ O conteúdo está dividido em blocos menores, facilitando leitura sem sobrecarre
 
 ---
 
+# Heurística 9: Ajudar Usuários a Reconhecer, Diagnosticar e Recuperar-se de Erros
+
+> **Definição:** As mensagens de erro devem ser claras e indicar soluções.
+>
+> **Verificação:** O sistema auxilia o usuário na recuperação de erros?
+
+---
+
+## Tela: Home
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Caso ocorram falhas no carregamento de projetos ou análises recentes, o sistema não apresenta mensagens explicando o problema ao usuário.
+
+**Boa prática sugerida:**  
+Adicionar mensagens simples como “Não foi possível carregar os dados” com botão “Tentar novamente”.
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema informa quando o arquivo possui formato inválido, porém utiliza alerta genérico do navegador, dificultando entendimento mais amigável do erro.
+
+**Boa prática sugerida:**  
+Exibir mensagens visuais integradas à interface explicando como corrigir o problema.
+
+**Exemplo da aplicação:** alerta ao enviar arquivo incompatível.
+
+<img width="1409" height="717" alt="image" src="https://github.com/user-attachments/assets/7377105d-08f9-492c-97d2-7895c234369d" />
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+O sistema não orienta claramente o usuário caso ele tente continuar sem selecionar um modelo válido.
+
+**Boa prática sugerida:**  
+Adicionar aviso como “Escolha um modelo antes de continuar”.
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+Não existem mensagens claras caso aconteça falha durante processamento das análises temporais.
+
+**Boa prática sugerida:**  
+Mostrar mensagens de erro com orientação para repetir a operação.
+
+---
+
+## Tela: Histórico
+
+**Status:** Não Atendida
+
+**Justificativa:**  
+O sistema não apresenta mensagens informando ao usuário quando ocorre falha no carregamento do histórico.
+
+**Boa prática sugerida:**  
+Adicionar mensagens de erro e atualização automática da página.
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+Por ser uma página apenas informativa, existem poucas possibilidades de erro durante utilização.
+
+**Exemplo da aplicação:** ausência de ações críticas na interface.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

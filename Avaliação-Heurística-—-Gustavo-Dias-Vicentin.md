@@ -275,3 +275,88 @@ A navegação permanece acessível durante toda a leitura, permitindo saída ime
 
 ---
 
+# Heurística 4: Consistência e Padronização
+
+> **Definição:** Os usuários não devem precisar adivinhar se diferentes palavras, situações ou ações significam a mesma coisa.
+>
+> **Verificação:** O sistema mantém padrões visuais e funcionais consistentes?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A tela inicial mantém o mesmo padrão visual presente em todo o sistema, utilizando menu lateral fixo, cards organizados e paleta de cores consistente.
+
+**Exemplo da aplicação:** repetição dos mesmos estilos de títulos, cores e componentes visuais.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os botões e áreas interativas seguem o mesmo padrão visual das demais telas, facilitando reconhecimento e aprendizado do usuário.
+
+**Exemplo da aplicação:** uso consistente de cores verdes, bordas arredondadas e tipografia semelhante.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os cards dos modelos seguem a mesma estrutura visual aplicada em outros componentes da plataforma, mantendo consistência entre espaçamentos, botões e destaques.
+
+**Exemplo da aplicação:** padronização visual entre cards e botões de seleção.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os gráficos e indicadores mantêm identidade visual alinhada com o restante do sistema, utilizando mesmas cores, estilos de cards e organização visual.
+
+**Exemplo da aplicação:** consistência entre gráficos, métricas e indicadores visuais.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+A organização dos cards segue o mesmo padrão da Home, reforçando familiaridade e previsibilidade na navegação.
+
+**Exemplo da aplicação:** utilização consistente de miniaturas, badges e espaçamentos.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página mantém alinhamento visual com as demais telas, preservando identidade visual, menu lateral e padronização tipográfica.
+
+**Exemplo da aplicação:** mesma estrutura visual utilizada em toda plataforma.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

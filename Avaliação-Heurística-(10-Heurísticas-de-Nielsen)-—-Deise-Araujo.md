@@ -96,3 +96,14 @@
 | **Comparação Temporal** | Destacou ausência de mensagens em falhas de processamento | Considerou insuficiente o feedback em caso de erro | Observou ausência de recuperação automática | Destacou falta de orientação em falhas dos gráficos | Considerou necessário explicar como repetir a análise |
 | **Histórico** | Observou ausência de feedback em histórico vazio | Considerou necessária mensagem para falha de carregamento | Destacou ausência de mensagens explicativas | Observou falta de tratamento visual de erros | Considerou necessário botão de atualização do histórico |
 | **Sobre** | Considerou a tela segura por ser apenas informativa | Destacou baixo risco de erros na página | Considerou a interação simples e sem falhas críticas | Observou ausência de ações complexas na tela | Destacou que a página possui apenas leitura de conteúdo |
+
+# Heurística 10 — Ajuda e Documentação
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Observou ausência de tutorial inicial | Destacou falta de guia “Como começar” | Considerou necessário onboarding para novos usuários | Observou ausência de dicas rápidas na tela inicial | Destacou falta de seção “Primeiros passos” |
+| **Upload de Imagem** | Considerou claras as instruções de upload | Destacou orientação sobre formatos aceitos | Observou facilidade de entendimento do envio | Considerou as instruções objetivas | Destacou clareza das orientações de upload |
+| **Seleção de Modelo** | Observou ausência de explicações sobre modelos | Destacou falta de exemplos de uso dos modelos | Considerou necessária ajuda simplificada | Observou ausência de documentação contextual | Destacou dificuldade para iniciantes entenderem os modelos |
+| **Comparação Temporal** | Observou ausência de explicação das métricas | Destacou falta de ajuda interpretativa nos gráficos | Considerou necessárias descrições rápidas | Observou ausência de tooltips informativos | Destacou falta de explicações detalhadas dos indicadores |
+| **Histórico** | Considerou ausente ajuda sobre filtros e busca | Destacou falta de orientações do histórico | Observou ausência de suporte contextual | Considerou necessária documentação auxiliar | Destacou falta de explicação sobre recuperação de análises |
+| **Sobre** | Considerou a página uma documentação básica do sistema | Destacou explicações gerais das funcionalidades | Observou boa descrição dos objetivos da plataforma | Considerou a tela útil como apoio informativo | Destacou organização clara das informações do sistema |

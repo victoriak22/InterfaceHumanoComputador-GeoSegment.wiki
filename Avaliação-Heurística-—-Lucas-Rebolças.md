@@ -366,3 +366,92 @@ Algumas seções possuem espaçamentos diferentes do restante da plataforma, cau
 Uniformizar margens e alinhamentos entre blocos de conteúdo.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 5: Prevenção de Erros
+
+> **Definição:** O sistema deve prevenir problemas antes que eles aconteçam.
+>
+> **Verificação:** Existem mecanismos para evitar erros do usuário?
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A interface evita excesso de opções na tela inicial, facilitando entendimento e diminuindo ações incorretas.
+
+**Exemplo da aplicação:** organização limpa e objetiva da dashboard.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O usuário consegue enviar arquivos facilmente, porém faltam mensagens preventivas antes do upload para evitar erros comuns.
+
+**Boa prática sugerida:**  
+Exibir mensagens como “Apenas arquivos JPG e PNG são permitidos”.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Os modelos possuem nomes técnicos que podem levar usuários iniciantes a escolher opções inadequadas sem entender diferenças.
+
+**Boa prática sugerida:**  
+Adicionar explicações simples sobre cada modelo antes do processamento.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Não existe aviso sobre tempo estimado da análise, o que pode fazer o usuário pensar que ocorreu falha no sistema.
+
+**Boa prática sugerida:**  
+Adicionar mensagem informando duração aproximada do processamento.
+
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os registros históricos são organizados de maneira clara, reduzindo confusão durante acesso às análises.
+
+**Exemplo da aplicação:** separação visual entre projetos e datas.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+Como não existem ações críticas nesta tela, o risco de erro do usuário é baixo.
+
+**Exemplo da aplicação:** página apenas para leitura de informações.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

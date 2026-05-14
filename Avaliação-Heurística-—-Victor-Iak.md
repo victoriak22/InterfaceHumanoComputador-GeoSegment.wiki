@@ -1,6 +1,8 @@
 # Heurística 1 — Visibilidade do Status do Sistema
 
 > **Definição:** O sistema deve sempre manter os usuários informados sobre o que está acontecendo, através de feedback apropriado em um tempo razoável.
+>
+> **Verificação:** Os usuários são mantidos informados sobre o progresso do sistema com apropriado feedback em um tempo razoável?
 
 ---
 
@@ -90,6 +92,8 @@ A página comunica adequadamente o objetivo do sistema e mantém consistência v
 # Heurística 2: Correspondência entre o Sistema e o Mundo Real
 
 > **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.
+>
+> **Verificação:** Os termos, ícones e fluxos utilizados são compreensíveis e próximos da realidade do usuário?
 
 ---
 
@@ -260,5 +264,95 @@ O histórico apresenta organização semelhante a galerias e sistemas de arquivo
 A divisão do conteúdo em tópicos facilita a compreensão das funcionalidades e objetivos do sistema.
 
 **Exemplo da aplicação:** separação entre propósito, funcionalidades e tecnologias utilizadas.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 3: Controle e Liberdade do Usuário
+
+> **Definição:** Os usuários devem ter liberdade para desfazer ações, cancelar operações e navegar sem dificuldades.
+
+---
+
+## Tela: Home
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Embora a navegação seja simples, não há atalhos rápidos para retornar diretamente às últimas análises realizadas.
+
+**Boa prática sugerida:**  
+Adicionar acesso rápido às atividades recentes diretamente na dashboard.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema não oferece mecanismo de desfazer após seleção incorreta da imagem ou interrupção clara do processamento.
+
+**Boa prática sugerida:**  
+Adicionar botão para remover imagem selecionada antes do envio final.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+A alteração entre modelos ocorre de forma livre e sem necessidade de reiniciar o processo de seleção.
+
+**Exemplo da aplicação:** seleção dinâmica entre diferentes modelos disponíveis.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Não existem controles claros para retornar aos parâmetros anteriores utilizados na comparação.
+
+**Boa prática sugerida:**  
+Adicionar histórico de comparações recentes ou botão “Voltar para configuração”.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Apesar da navegação livre entre registros, não existem ações rápidas para excluir, restaurar ou reorganizar análises.
+
+**Boa prática sugerida:**  
+Adicionar ações contextuais nos cards do histórico.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+O usuário pode interromper a leitura e navegar para outras páginas sem restrições.
+
+**Exemplo da aplicação:** navegação lateral persistente.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

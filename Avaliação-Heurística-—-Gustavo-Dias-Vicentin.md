@@ -362,3 +362,90 @@ A página mantém alinhamento visual com as demais telas, preservando identidade
 **Exemplo da aplicação:** mesma estrutura visual utilizada em toda plataforma.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 5: Prevenção de Erros
+
+> **Definição:** O sistema deve prevenir problemas antes que eles aconteçam.
+
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página inicial possui navegação simples e organizada, reduzindo chances de o usuário clicar em opções erradas.
+
+**Exemplo da aplicação:** menu lateral separado por categorias claras.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema aceita apenas formatos válidos, porém não informa claramente antes do envio quais tipos e tamanhos de arquivos são permitidos.
+
+**Boa prática sugerida:**  
+Mostrar mensagem visível com formatos aceitos e tamanho máximo do arquivo.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+<img width="1419" height="726" alt="image" src="https://github.com/user-attachments/assets/beb3ad3e-37fd-414c-87b4-f87c4a667c38" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+O modelo escolhido fica destacado visualmente, evitando que o usuário processe a imagem utilizando opção errada.
+
+**Exemplo da aplicação:** destaque em verde no modelo selecionado.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+A análise pode ser iniciada sem confirmação prévia, o que pode gerar processamento desnecessário por engano.
+
+**Boa prática sugerida:**  
+Adicionar aviso de confirmação antes de iniciar comparações demoradas.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+As análises ficam organizadas visualmente, reduzindo risco de o usuário abrir arquivos errados.
+
+**Exemplo da aplicação:** cards separados por projeto e data.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A página possui apenas informações descritivas, sem ações críticas que possam causar erros.
+
+**Exemplo da aplicação:** conteúdo apenas informativo.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />

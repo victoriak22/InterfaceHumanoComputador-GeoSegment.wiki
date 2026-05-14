@@ -1,7 +1,8 @@
 # Heurística 1 — Visibilidade do Status do Sistema
 
 > **Definição:** O sistema deve sempre manter os usuários informados sobre o que está acontecendo, através de feedback apropriado em um tempo razoável.
-
+>
+> **Verificação:** Os usuários são mantidos informados sobre o progresso do sistema com apropriado feedback em um tempo razoável?
 ---
 
 ## Tela: Home
@@ -92,6 +93,8 @@ Adicionar menu interno fixo ou indicador de seção ativa durante a rolagem.
 # Heurística 2: Correspondência entre o Sistema e o Mundo Real
 
 > **Definição:** O sistema deve falar a linguagem do usuário, utilizando palavras, conceitos e convenções familiares, seguindo a lógica do mundo real.
+>
+> **Verificação:** Os termos, ícones e fluxos utilizados são compreensíveis e próximos da realidade do usuário?
 
 ---
 
@@ -179,3 +182,94 @@ Algumas descrições utilizam termos técnicos relacionados a inteligência arti
 Adicionar explicações mais acessíveis para usuários sem conhecimento técnico.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+
+# Heurística 3: Controle e Liberdade do Usuário
+
+> **Definição:** Os usuários devem ter liberdade para desfazer ações, cancelar operações e navegar sem dificuldades.
+>
+> **Verificação:** O sistema oferece formas claras de retornar, cancelar ou corrigir ações?
+---
+
+## Tela: Home
+
+**Status:** Atendida
+
+**Justificativa:**  
+A presença do menu lateral fixo facilita a troca rápida entre páginas, permitindo que o usuário navegue livremente sem necessidade de retornar manualmente para a tela inicial.
+
+**Exemplo da aplicação:** navegação contínua entre Home, Histórico e Upload.
+
+<img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
+
+---
+
+## Tela: Upload de Imagem
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+O sistema permite substituir facilmente uma imagem enviada, porém não apresenta opção clara para cancelar o envio durante o processo.
+
+**Boa prática sugerida:**  
+Adicionar botão “Cancelar Upload” visível durante o envio da imagem.
+
+<img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
+
+---
+
+## Tela: Seleção de Modelo
+
+**Status:** Atendida
+
+**Justificativa:**  
+Os modelos podem ser alterados livremente antes da execução, garantindo flexibilidade ao usuário na tomada de decisão.
+
+**Exemplo da aplicação:** troca instantânea entre modelos sem bloqueios.
+
+<img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
+
+---
+
+## Tela: Comparação Temporal
+
+**Status:** Parcialmente Atendida
+
+**Justificativa:**  
+Após visualizar os resultados, não existe ação rápida para iniciar uma nova comparação ou editar os parâmetros utilizados anteriormente.
+
+**Boa prática sugerida:**  
+Adicionar botão “Refazer Comparação” ou “Editar Análise”.
+
+<img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
+<img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+---
+
+## Tela: Histórico
+
+**Status:** Atendida
+
+**Justificativa:**  
+O usuário pode acessar análises anteriores livremente, retornando entre registros sem restrições.
+
+**Exemplo da aplicação:** histórico navegável com múltiplos cards acessíveis.
+
+<img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
+
+---
+
+## Tela: Sobre
+
+**Status:** Atendida
+
+**Justificativa:**  
+A navegação permanece acessível durante toda a leitura, permitindo saída imediata da página sem perda de contexto.
+
+**Exemplo da aplicação:** menu lateral fixo durante navegação.
+
+<img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
+
+---
+

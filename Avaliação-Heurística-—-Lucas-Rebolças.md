@@ -518,6 +518,7 @@ Os gráficos e legendas permitem compreender os resultados sem necessidade de me
 **Exemplo da aplicação:** gráficos comparativos e indicadores visuais claros.
 
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
+<img width="1408" height="867" alt="image" src="https://github.com/user-attachments/assets/24a29cd9-d9a2-44e0-bf53-299bd8e2ed80" />
 
 ---
 

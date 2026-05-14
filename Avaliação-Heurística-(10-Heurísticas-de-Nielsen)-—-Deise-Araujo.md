@@ -52,3 +52,14 @@
 | **Comparação Temporal** | Identificou ausência de confirmação antes da análise | Observou falta de aviso sobre tempo de processamento | Destacou ausência de confirmação antes de iniciar processamento | Considerou necessário confirmar análises pesadas | Destacou clareza dos resultados após processamento |
 | **Histórico** | Considerou os cards organizados e fáceis de entender | Destacou clareza visual entre registros históricos | Observou boa separação visual entre projetos | Apontou ausência de confirmação para exclusão de análises | Considerou o histórico organizado e de fácil navegação |
 | **Sobre** | Considerou a tela segura por ser apenas informativa | Destacou baixo risco de erros na navegação | Considerou a página apenas para leitura | Observou ausência de ações críticas na tela | Considerou o conteúdo apenas explicativo e sem riscos |
+
+# Heurística 6 — Reconhecimento em vez de Memorização
+
+| Tela | Deise Araujo | Gustavo Vicentin | Lucas Rebolças | Victor Iak | Vinicius Saide |
+|---|---|---|---|---|---|
+| **Home** | Destacou menu lateral sempre visível | Considerou úteis os projetos recentes na tela inicial | Destacou acesso rápido sem precisar decorar caminhos | Considerou navegação fixa intuitiva | Destacou facilidade para localizar funcionalidades |
+| **Upload de Imagem** | Considerou os ícones e instruções claros | Destacou reconhecimento fácil dos elementos de upload | Considerou os padrões visuais familiares ao usuário | Destacou simplicidade da área de arrastar arquivos | Considerou os elementos visuais intuitivos |
+| **Seleção de Modelo** | Observou dificuldade causada pelos nomes técnicos | Destacou ausência de exemplos simples dos modelos | Considerou difícil reconhecer diferenças entre modelos | Considerou a organização visual suficiente | Destacou necessidade de descrições resumidas |
+| **Comparação Temporal** | Destacou indicadores coloridos fáceis de interpretar | Considerou gráficos intuitivos e claros | Destacou compreensão sem necessidade de memorizar dados | Considerou os gráficos bem organizados visualmente | Destacou apoio visual com resumos e indicadores |
+| **Histórico** | Destacou visualização rápida das análises anteriores | Considerou fácil reconhecer projetos antigos | Observou clareza das miniaturas e datas | Destacou organização dos cards históricos | Considerou o histórico visualmente intuitivo |
+| **Sobre** | Considerou os tópicos bem organizados | Observou dificuldade em algumas partes técnicas | Destacou separação clara das informações | Considerou a leitura simples e organizada | Destacou facilidade para localizar informações |

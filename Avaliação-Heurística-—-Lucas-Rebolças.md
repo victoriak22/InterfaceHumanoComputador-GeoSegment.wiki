@@ -194,12 +194,13 @@ Adicionar explicações mais acessíveis para usuários sem conhecimento técnic
 
 ## Tela: Home
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-A presença do menu lateral fixo facilita a troca rápida entre páginas, permitindo que o usuário navegue livremente sem necessidade de retornar manualmente para a tela inicial.
+Embora a navegação seja simples, não há atalhos rápidos para retornar diretamente às últimas análises realizadas.
 
-**Exemplo da aplicação:** navegação contínua entre Home, Histórico e Upload.
+**Boa prática sugerida:**  
+Adicionar acesso rápido às atividades recentes diretamente na dashboard.
 
 <img width="1488" height="665" alt="image" src="https://github.com/user-attachments/assets/5169d6ee-62c5-45c2-9e1d-6779956d0071" />
 
@@ -210,10 +211,10 @@ A presença do menu lateral fixo facilita a troca rápida entre páginas, permit
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-O sistema permite substituir facilmente uma imagem enviada, porém não apresenta opção clara para cancelar o envio durante o processo.
+O sistema não oferece mecanismo de desfazer após seleção incorreta da imagem ou interrupção clara do processamento.
 
 **Boa prática sugerida:**  
-Adicionar botão “Cancelar Upload” visível durante o envio da imagem.
+Adicionar botão para remover imagem selecionada antes do envio final.
 
 <img width="1433" height="632" alt="image" src="https://github.com/user-attachments/assets/dc8bf6ba-87bc-4534-9e5d-12a064554849" />
 
@@ -224,9 +225,9 @@ Adicionar botão “Cancelar Upload” visível durante o envio da imagem.
 **Status:** Atendida
 
 **Justificativa:**  
-Os modelos podem ser alterados livremente antes da execução, garantindo flexibilidade ao usuário na tomada de decisão.
+A alteração entre modelos ocorre de forma livre e sem necessidade de reiniciar o processo de seleção.
 
-**Exemplo da aplicação:** troca instantânea entre modelos sem bloqueios.
+**Exemplo da aplicação:** seleção dinâmica entre diferentes modelos disponíveis.
 
 <img width="1386" height="751" alt="image" src="https://github.com/user-attachments/assets/1bc90aeb-3c79-465a-84ab-45d00780cf91" />
 
@@ -237,24 +238,26 @@ Os modelos podem ser alterados livremente antes da execução, garantindo flexib
 **Status:** Parcialmente Atendida
 
 **Justificativa:**  
-Após visualizar os resultados, não existe ação rápida para iniciar uma nova comparação ou editar os parâmetros utilizados anteriormente.
+Não existem controles claros para retornar aos parâmetros anteriores utilizados na comparação.
 
 **Boa prática sugerida:**  
-Adicionar botão “Refazer Comparação” ou “Editar Análise”.
+Adicionar histórico de comparações recentes ou botão “Voltar para configuração”.
 
 <img width="1387" height="806" alt="image" src="https://github.com/user-attachments/assets/0d38944c-5b1c-4c44-8850-0ad9b1a04708" />
 <img width="1423" height="823" alt="image" src="https://github.com/user-attachments/assets/6083fdc3-c0ec-4e5a-8d8a-20b52f1be943" />
 <img width="1412" height="855" alt="image" src="https://github.com/user-attachments/assets/a4f525bf-0e5f-44ee-8da6-b838f0b5e48a" />
+
 ---
 
 ## Tela: Histórico
 
-**Status:** Atendida
+**Status:** Parcialmente Atendida
 
 **Justificativa:**  
-O usuário pode acessar análises anteriores livremente, retornando entre registros sem restrições.
+Apesar da navegação livre entre registros, não existem ações rápidas para excluir, restaurar ou reorganizar análises.
 
-**Exemplo da aplicação:** histórico navegável com múltiplos cards acessíveis.
+**Boa prática sugerida:**  
+Adicionar ações contextuais nos cards do histórico.
 
 <img width="1473" height="722" alt="image" src="https://github.com/user-attachments/assets/01ed724d-d362-4d52-9d14-78e9165793c0" />
 
@@ -265,11 +268,8 @@ O usuário pode acessar análises anteriores livremente, retornando entre regist
 **Status:** Atendida
 
 **Justificativa:**  
-A navegação permanece acessível durante toda a leitura, permitindo saída imediata da página sem perda de contexto.
+O usuário pode interromper a leitura e navegar para outras páginas sem restrições.
 
-**Exemplo da aplicação:** menu lateral fixo durante navegação.
+**Exemplo da aplicação:** navegação lateral persistente.
 
 <img width="1300" height="802" alt="image" src="https://github.com/user-attachments/assets/e337c93c-6184-424a-ba70-87ad590d556a" />
-
----
-

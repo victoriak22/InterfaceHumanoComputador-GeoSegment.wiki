@@ -28,8 +28,8 @@ Os modelos “U-Net” e “DeepLabV3+” aparecem sem explicação simplificada
 ### Grau de severidade:
 - ( ) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
-- ( ) Grave - 3  
+- ( ) Simples - 2  
+- (X) Grave - 3  
 - ( ) Catastrófico - 4  
 
 ---
@@ -44,8 +44,8 @@ O sistema não possui botão claro para cancelar upload ou reiniciar rapidamente
 
 ### Grau de severidade:
 - ( ) Sem importância - 0  
-- ( ) Cosmético - 1  
-- (X) Simples - 2  
+- (X) Cosmético - 1  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -60,8 +60,8 @@ O projeto de elementos como objetos e ações tem o mesmo significado ou efeito 
 Alguns espaçamentos e tamanhos de textos variam entre cards e telas do sistema, reduzindo padronização visual completa.
 
 ### Grau de severidade:
-- ( ) Sem importância - 0  
-- (X) Cosmético - 1  
+- (X) Sem importância - 0  
+- ( ) Cosmético - 1  
 - ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
@@ -128,9 +128,9 @@ Os diálogos contêm informações irrelevantes ou raramente necessárias?
 A tela de comparação temporal apresenta muitos gráficos e métricas simultaneamente, causando sobrecarga visual.
 
 ### Grau de severidade:
-- ( ) Sem importância - 0  
+- (X) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -145,9 +145,9 @@ As mensagens de erro são expressas em linguagem simples (sem códigos), descrev
 As mensagens de erro utilizam alertas genéricos do navegador sem orientação detalhada para solução do problema.
 
 ### Grau de severidade:
-- ( ) Sem importância - 0  
+- (X) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 

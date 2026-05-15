@@ -78,8 +78,8 @@ A tela de upload não informa claramente tamanho máximo permitido antes do envi
 
 ### Grau de severidade:
 - ( ) Sem importância - 0  
-- ( ) Cosmético - 1  
-- (X) Simples - 2  
+- (X) Cosmético - 1  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -96,8 +96,8 @@ Os modelos são apresentados apenas por nomes técnicos, exigindo que o usuário
 ### Grau de severidade:
 - ( ) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
-- ( ) Grave - 3  
+- ( ) Simples - 2  
+- (X) Grave - 3  
 - ( ) Catastrófico - 4  
 
 ---
@@ -145,9 +145,9 @@ As mensagens de erro são expressas em linguagem simples (sem códigos), descrev
 As mensagens de erro utilizam alertas genéricos do navegador sem orientação detalhada para solução do problema.
 
 ### Grau de severidade:
-- ( ) Sem importância - 0  
+- (X) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
+- ( ) Simples - 2  
 - ( ) Grave - 3  
 - ( ) Catastrófico - 4  
 
@@ -164,6 +164,6 @@ O sistema não possui tutorial inicial ou ajuda contextual para usuários inicia
 ### Grau de severidade:
 - ( ) Sem importância - 0  
 - ( ) Cosmético - 1  
-- (X) Simples - 2  
-- ( ) Grave - 3  
+- ( ) Simples - 2  
+- (X) Grave - 3  
 - ( ) Catastrófico - 4  
